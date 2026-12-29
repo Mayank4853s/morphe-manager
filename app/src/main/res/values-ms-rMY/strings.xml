@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Keluaran terbaru tidak dapat disemak. Menampal dengan bundle yang dipasang masih boleh berfungsi, dan semakan kemas kini seterusnya akan cuba lagi</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Berkas tampalan tidak dapat dimuat turun. URL sumber mungkin salah atau fail itu tidak ada</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Fail tampalan tidak dapat dimuat turun. URL sumber mungkin salah atau fail itu tidak wujud. Ketik untuk mengubahnya</string>
+    <string name="sources_management_awaits_download_hint">Pakej tampalan belum dimuat turun. Ketik untuk memuat turunnya</string>
     <string name="sources_management_outdated_manager_badge">Kemas kini Morphe</string>
     <string name="sources_management_outdated_manager_hint">Sumber ini dibina untuk patcher %1$s, tetapi Morphe %2$s termasuk patcher %3$s. Kemas kini Morphe untuk menggunakannya</string>
     <string name="sources_management_held_back_badge">Ranap</string>
@@ -393,6 +394,7 @@ Pilih dari mana untuk mengambil APK tersebut"</string>
     <string name="expert_mode_options_customized">Disesuaikan</string>
     <string name="expert_mode_patch_required_by_installer">Diperlukan untuk sasaran pemasangan yang dipilih</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Tetap digunakan, diperlukan oleh %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Tidak tersedia untuk sasaran pemasangan yang dipilih</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Memerlukan APK yang dibina untuk %s</string>
     <string name="expert_mode_multiple_sources_warning_title">Pelbagai sumber tampalan dipilih</string>
@@ -808,6 +810,7 @@ Nyahpasang akan memadam semua data aplikasi secara kekal"</string>
     <string name="patcher_out_of_memory_message">Patcher kehabisan memori dengan heap %1$s MB. Aplikasi ini terlalu besar untuk patch yang dipilih. Cuba patch dengan lebih sedikit sumber patch, atau pilih lebih sedikit patch</string>
     <string name="install_app_success">Pemasangan berjaya</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Aplikasi telah dipasang, tetapi Morphe tidak dapat menambahkannya ke senarai aplikasi yang telah ditampal anda</string>
     <string name="install_app_fail">Gagal untuk dipasang: %s</string>
     <string name="install_ignore_signature">Pasang juga</string>
     <string name="install_ignore_signature_description">Mengekalkan data aplikasi, tetapi hanya berfungsi jika modul root melumpuhkan pengesahan tandatangan Android</string>

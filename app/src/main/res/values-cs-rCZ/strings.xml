@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Nepodařilo se zkontrolovat nejnovější verzi. Opravování s nainstalovaným balíčkem stále funguje a při příští kontrole aktualizace bude zkuseno znovu</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Balíček oprav nemohl být stažen. Adresa URL zdroje může být neplatná nebo soubor nemusí existovat</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Balíček záplat nešlo stáhnout. Zdrojová URL adresa může být nesprávná nebo soubor neexistuje. Klepnutím ji změňte</string>
+    <string name="sources_management_awaits_download_hint">Balíček záplat ještě nebyl stažen. Klepnutím jej stáhnete</string>
     <string name="sources_management_outdated_manager_badge">Aktualizovat Morphe</string>
     <string name="sources_management_outdated_manager_hint">Tento zdroj je vytvořen pro patcher %1$s, ale Morphe %2$s obsahuje patcher %3$s. Aktualizujte Morphe pro jeho použití</string>
     <string name="sources_management_held_back_badge">Pád</string>
@@ -393,6 +394,7 @@ Vyberte, odkud vzít její APK"</string>
     <string name="expert_mode_options_customized">Přizpůsobené</string>
     <string name="expert_mode_patch_required_by_installer">Vyžadováno pro vybraný cíl instalace</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Použito přesto, vyžaduje %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Není k dispozici pro vybraný cíl instalace</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Vyžaduje APK sestavenou pro %s</string>
     <string name="expert_mode_multiple_sources_warning_title">Vybráno více zdrojů záplat</string>
@@ -807,6 +809,7 @@ Odinstalace trvale smaže všechna data aplikace"</string>
     <string name="patcher_out_of_memory_message">Patcher vyčerpal paměť při haldě %1$s MB. Tato aplikace je příliš velká pro vybrané záplaty. Zkuste záplatovat s menším počtem zdrojů záplat nebo vyberte méně záplat</string>
     <string name="install_app_success">Úspěšně nainstalováno</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Aplikace je nainstalována, ale Morphe ji nemohl přidat k vašim upraveným aplikacím</string>
     <string name="install_app_fail">Selhání instalace aplikace: %s</string>
     <string name="install_ignore_signature">Přesto instalovat</string>
     <string name="install_ignore_signature_description">Zachovává data aplikace, ale funguje pouze v případě, že root modul zakáže ověřování podpisu systému Android.</string>

@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Uusima versiooni kontrollimine ei õnnestunud. Parandamine installitud paketiga toimib ikka ning järgmine uuenduskontroll proovib uuesti</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Paigapaketti ei õnnestunud alla laadida. Allika URL võib olla vale või fail puudub</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Paigapaketti ei õnnestunud alla laadida. Allika URL võib olla vale või fail puudub. Muutmiseks puuduta</string>
+    <string name="sources_management_awaits_download_hint">Hiljuti pole plaastikogu veel alla laaditud. Allalaadimiseks puuduta</string>
     <string name="sources_management_outdated_manager_badge">Uuenda Morphet</string>
     <string name="sources_management_outdated_manager_hint">See allikas on loodud paikaja versioonile %1$s, kuid Morphe %2$s sisaldab paikajat %3$s. Selle kasutamiseks uuenda Morphet</string>
     <string name="sources_management_held_back_badge">Jooksis kokku</string>
@@ -393,6 +394,7 @@ Vali, kust selle APK võtta"</string>
     <string name="expert_mode_options_customized">Kohandatud</string>
     <string name="expert_mode_patch_required_by_installer">Nõutav valitud installimissihtkoha jaoks</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Rakendatud sellegipoolest, nõuab %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Valitud installamise sihtkohaga ei ole saadaval</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Vajalik %s jaoks ehitatud APK</string>
     <string name="expert_mode_multiple_sources_warning_title">Valitud on mitu paigaallikat</string>
@@ -573,7 +575,7 @@ Parandatud rakendust ei installita siia. Vali selle asemel selle seadme jaoks eh
     <string name="home_app_info_uninstall_title">Kas eemaldada see rakendus?</string>
     <string name="home_app_info_uninstall_removes_data">Rakendus ja selle andmed eemaldatakse sellest seadmest</string>
     <string name="batch_uninstall_confirm_body">Valitud rakendused eemaldatakse sinu seadmest jäädavalt</string>
-    <string name="batch_delete_confirm_body">Selle seadme rakendused kustutatakse koos nende andmetega. Kustutatakse ka salvestatud paigutatud ja originaal APK-d</string>
+    <string name="batch_delete_confirm_body">Selle seadme rakendused kustutatakse koos nende andmetega. Kustutatakse ka salvestatud paigatud ja originaalsed APK-d</string>
     <string name="home_app_info_remove_app_warning">See kustutab jäädavalt:</string>
     <string name="home_app_info_delete_item_database">Andmebaasi kirje</string>
     <string name="home_app_info_delete_item_patched_apk">Paigatud APK-fail</string>

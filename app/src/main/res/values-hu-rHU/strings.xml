@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">A legújabb kiadás nem ellenőrizhető volt. A telepített csomaggal való javítás továbbra is működik, a következő frissítési ellenőrzés pedig újra megpróbálja</string>
     <string name="sources_management_metadata_unavailable_hint_missing">A módosítócsomag letöltése nem sikerült. A forrás URL helytelen lehet, vagy a fájl nem létezik.</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">A módosítócsomag nem tölthető le. A forrás URL-címe helytelen lehet, vagy a fájl nem létezik. Koppints a megváltoztatáshoz</string>
+    <string name="sources_management_awaits_download_hint">A javításcsomag még nincs letöltve. Koppintson a letöltéshez</string>
     <string name="sources_management_outdated_manager_badge">Morphe frissítése</string>
     <string name="sources_management_outdated_manager_hint">Ez a forrás a %1$s módosítóprogramhoz készült, de a Morphe %2$s a %3$s módosítóprogramot tartalmazza. Frissítsd a Morphe-t a használatához.</string>
     <string name="sources_management_held_back_badge">Összeomlott</string>
@@ -394,6 +395,7 @@ Válaszd ki, honnan szerezd be az APK-t"</string>
     <string name="expert_mode_options_customized">Testreszabott</string>
     <string name="expert_mode_patch_required_by_installer">Szükséges a kiválasztott telepítési célhoz.</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Mindenképpen alkalmazva, a következő követeli meg: %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Nem érhető el a kiválasztott telepítési célhoz.</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Szükség van egy %s architektúrára épített APK-ra</string>
     <string name="expert_mode_multiple_sources_warning_title">Több patchforrás van kiválasztva</string>
@@ -808,6 +810,7 @@ Az eltávolítás véglegesen törli az alkalmazás összes adatát."</string>
     <string name="patcher_out_of_memory_message">A javítóprogram %1$s MB-os vermemmel futott ki. Az alkalmazás túl nagy a kiválasztott javításokhoz. Próbáljon meg kevesebb javítási forrással vagy kevesebb javítással alkalmazni a javítást</string>
     <string name="install_app_success">Sikeresen telepítve</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Az alkalmazás telepítve van, de a Morphe nem tudta hozzáadni a javított alkalmazásokhoz</string>
     <string name="install_app_fail">Nem sikerült telepíteni az alkalmazást: %s</string>
     <string name="install_ignore_signature">Telepítés mindenképpen</string>
     <string name="install_ignore_signature_description">Megőrzi az alkalmazás adatait, de csak akkor működik, ha egy root modul letiltja az Android aláírás-ellenőrzését.</string>

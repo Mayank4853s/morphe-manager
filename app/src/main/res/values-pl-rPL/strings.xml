@@ -576,7 +576,7 @@ Zmodyfikowana aplikacja nie zainstaluje się tutaj. Wybierz zamiast tego plik AP
     <string name="home_app_info_uninstall_title">Odinstalować tę aplikację?</string>
     <string name="home_app_info_uninstall_removes_data">Aplikacja i jej dane zostaną usunięte z tego urządzenia</string>
     <string name="batch_uninstall_confirm_body">Wybrane aplikacje zostaną trwale usunięte z twojego urządzenia</string>
-    <string name="batch_delete_confirm_body">Aplikacje wciąż znajdujące się na tym urządzeniu zostaną odinstalowane wraz z ich danymi. Zapisane zmodyfikowane i oryginalne pliki APK również zostaną usunięte</string>
+    <string name="batch_delete_confirm_body">Aplikacje nadal obecne na tym urządzeniu zostaną odinstalowane wraz z ich danymi. Zapisane zmodyfikowane i oryginalne pliki APK również zostaną usunięte</string>
     <string name="home_app_info_remove_app_warning">Spowoduje to trwałe usunięcie:</string>
     <string name="home_app_info_delete_item_database">Wpis w bazie danych</string>
     <string name="home_app_info_delete_item_patched_apk">Zmodyfikowany plik APK</string>

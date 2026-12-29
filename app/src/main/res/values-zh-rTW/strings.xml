@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">無法檢查最新版本。使用已安裝的組合包進行修補仍然有效，下次檢查更新時將再次嘗試</string>
     <string name="sources_management_metadata_unavailable_hint_missing">無法下載修補程式集。來源 URL 可能不正確，或檔案不存在</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">無法下載修補程式集。來源 URL 可能不正確，或檔案不存在。輕觸以變更</string>
+    <string name="sources_management_awaits_download_hint">修補包尚未下載。點選即可下載</string>
     <string name="sources_management_outdated_manager_badge">更新 Morphe</string>
     <string name="sources_management_outdated_manager_hint">此來源專為修補工具 %1$s 建置，但 Morphe %2$s 內含修補工具 %3$s。請更新 Morphe 才能使用</string>
     <string name="sources_management_held_back_badge">已當機</string>
@@ -393,6 +394,7 @@
     <string name="expert_mode_options_customized">自訂</string>
     <string name="expert_mode_patch_required_by_installer">選定安裝目標需要</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">仍已套用，為 %s 所必需</string>
     <string name="expert_mode_patch_unavailable_for_installer">未針對選定的安裝目標提供</string>
     <string name="expert_mode_patch_unavailable_for_architecture">需要為 %s 建置 APK</string>
     <string name="expert_mode_multiple_sources_warning_title">已選取多個修補來源</string>
@@ -807,6 +809,7 @@
     <string name="patcher_out_of_memory_message">修補工具的記憶體不足（堆積大小：%1$s MB）。此應用程式的檔案較大，目前的記憶體無法套用所有選取的修補程式。請改用較少的修補來源，或減少選取的修補程式</string>
     <string name="install_app_success">安裝成功</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">應用程式已安裝，但 Morphe 無法將它加入已修補的應用程式中</string>
     <string name="install_app_fail">無法安裝應用程式：%s</string>
     <string name="install_ignore_signature">仍要安裝</string>
     <string name="install_ignore_signature_description">保留應用程式資料，但僅在 root 模組停用 Android 的簽章驗證時有效</string>

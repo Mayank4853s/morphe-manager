@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">ไม่สามารถตรวจสอบรุ่นล่าสุดได้ การแพตช์ด้วยชุดติดตั้งที่ติดตั้งไว้แล้วยังคงใช้งานได้ และจะลองตรวจสอบการอัปเดตอีกครั้งในครั้งถัดไป</string>
     <string name="sources_management_metadata_unavailable_hint_missing">ไม่สามารถดาวน์โหลดชุดแพตช์ได้ URL แหล่งที่มาอาจไม่ถูกต้อง หรือไฟล์ไม่มีอยู่</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">ไม่สามารถดาวน์โหลดชุดแพตช์ได้ URL แหล่งที่มาอาจไม่ถูกต้อง หรือไฟล์ไม่มีอยู่ แตะเพื่อเปลี่ยน</string>
+    <string name="sources_management_awaits_download_hint">ยังไม่ได้ดาวน์โหลดชุดแพตช์ แตะเพื่อดาวน์โหลด</string>
     <string name="sources_management_outdated_manager_badge">อัปเดต Morphe</string>
     <string name="sources_management_outdated_manager_hint">แหล่งที่มานี้สร้างขึ้นสำหรับตัวแพตช์ %1$s แต่ Morphe %2$s มีตัวแพตช์ %3$s อัปเดต Morphe เพื่อใช้งาน</string>
     <string name="sources_management_held_back_badge">ขัดข้อง</string>
@@ -393,6 +394,7 @@
     <string name="expert_mode_options_customized">กำหนดเอง</string>
     <string name="expert_mode_patch_required_by_installer">จำเป็นสำหรับเป้าหมายการติดตั้งที่เลือก</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">ใช้งานต่อไปอยู่ดี ต้องใช้โดย %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">ใช้ไม่ได้กับเป้าหมายการติดตั้งที่เลือก</string>
     <string name="expert_mode_patch_unavailable_for_architecture">ต้องการ APK ที่สร้างขึ้นสำหรับ %s</string>
     <string name="expert_mode_multiple_sources_warning_title">หลายแหล่งที่มาแพตช์ถูกเลือก</string>
@@ -807,6 +809,7 @@
     <string name="patcher_out_of_memory_message">ตัวแพตช์ทำงานล้มเหลวเนื่องจากหน่วยความจำหมดโดยมีฮีปขนาด %1$s MB แอปนี้มีขนาดใหญ่เกินไปสำหรับแพตช์ที่เลือก ลองแพตช์โดยใช้แหล่งแพตช์น้อยลง หรือเลือกแพตช์ให้น้อยลง</string>
     <string name="install_app_success">ติดตั้งสำเร็จแล้ว</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">แอปได้รับการติดตั้งแล้ว แต่ Morphe ไม่สามารถเพิ่มแอปไปยังรายการแอปที่ปรับแต่งแล้วของคุณได้</string>
     <string name="install_app_fail">ไม่สามารถติดตั้งแอปได้: %s</string>
     <string name="install_ignore_signature">ติดตั้งต่อไป</string>
     <string name="install_ignore_signature_description">เก็บข้อมูลแอป แต่จะใช้งานได้ก็ต่อเมื่อโมดูลรูทปิดใช้งานการตรวจสอบลายเซ็นของ Android</string>

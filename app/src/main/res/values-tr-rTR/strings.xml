@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">En son sürüm kontrol edilemedi. Yüklenen paketle yamalama hala çalışıyor ve bir sonraki güncelleme kontrolü tekrar deneyecek</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Yama paketi indirilemedi. Kaynak URL\'si yanlış olabilir veya dosya mevcut olmayabilir</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Yama paketi indirilemedi. Kaynak URL\'si yanlış olabilir veya dosya mevcut değildir. URL\'yi değiştirmek için dokunun</string>
+    <string name="sources_management_awaits_download_hint">Yama paketi henüz indirilmedi. İndirmek için dokunun</string>
     <string name="sources_management_outdated_manager_badge">Morphe\'yi güncelleyin</string>
     <string name="sources_management_outdated_manager_hint">Bu kaynak, %1$s yama programı için oluşturulmuş, ancak Morphe %2$s, %3$s yama programını içeriyor. Bunu kullanmak için Morphe\'yi güncelleyin</string>
     <string name="sources_management_held_back_badge">Çöktü</string>
@@ -393,6 +394,7 @@ APK'nin nereden alınacağını seçin"</string>
     <string name="expert_mode_options_customized">Özelleştirilmiş</string>
     <string name="expert_mode_patch_required_by_installer">Seçilen yükleme hedefi için gerekli</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Yine de uygulandı, %s için gerekli</string>
     <string name="expert_mode_patch_unavailable_for_installer">Seçilen yükleme hedefi için kullanılamıyor</string>
     <string name="expert_mode_patch_unavailable_for_architecture">%s için bir APK oluşturulması gerekiyor</string>
     <string name="expert_mode_multiple_sources_warning_title">Birden fazla yama kaynağı seçildi</string>

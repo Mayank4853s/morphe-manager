@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">No s\'ha pogut comprovar l\'última versió. El retallat amb el paquet instal·lat continua funcionant, i la propera comprova d\'actualització ho intentarà de nou</string>
     <string name="sources_management_metadata_unavailable_hint_missing">No s\'ha pogut descarregar el paquet del pegat. La URL de la font pot ser incorrecta o el fitxer no existeix</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">No s\'ha pogut descarregar el paquet de patxes. És possible que l\'URL d\'origen sigui incorrecte o que el fitxer no existeixi. Toca per canviar-lo</string>
+    <string name="sources_management_awaits_download_hint">El paquet de patches encara no s\'ha descarregat. Toca per descarregar-lo</string>
     <string name="sources_management_outdated_manager_badge">Actualitza Morphe</string>
     <string name="sources_management_outdated_manager_hint">Aquesta font s\'ha creat per al patcher %1$s, però Morphe %2$s inclou el patcher %3$s. Actualitza Morphe per utilitzar-la</string>
     <string name="sources_management_held_back_badge">Tancament inesperat</string>
@@ -393,6 +394,7 @@ Tria d'on vols obtenir l'APK"</string>
     <string name="expert_mode_options_customized">Personalitzat</string>
     <string name="expert_mode_patch_required_by_installer">Requisit per al destí d\'instal·lació seleccionat</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Aplicat igualment, requerit per %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">No disponible per al destí d\'instal·lació seleccionat</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Necessita un APK construit per a %s</string>
     <string name="expert_mode_multiple_sources_warning_title">S\'han seleccionat diverses fonts de pegats</string>
@@ -807,6 +809,7 @@ Desinstal·lar-la esborrarà permanentment totes les dades de l'aplicació"</str
     <string name="patcher_out_of_memory_message">El patxador s\'ha quedat sense memòria amb un heap de %1$s MB. Aquesta aplicació és massa gran per als patxes seleccionats. Prova de patxar amb menys fonts de patxes o selecciona\'n menys</string>
     <string name="install_app_success">Instal·lat correctament</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">L\'aplicació està instal·lada, però Morphe no l\'ha pogut afegir a les teves aplicacions modificades</string>
     <string name="install_app_fail">Error en instal·lar l\'aplicació: %s</string>
     <string name="install_ignore_signature">Instal·lar de totes maneres</string>
     <string name="install_ignore_signature_description">Conserva les dades de l\'aplicació, però només funciona si un mòdul root desactiva la verificació de signatura d\'Android</string>

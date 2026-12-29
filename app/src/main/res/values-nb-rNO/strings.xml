@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Kunne ikke sjekke den nyeste utgivelsen. Patching med den installerte pakken fungerer fortsatt, og neste oppdateringssjekk vil prøve igjen</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Patch-pakken kunne ikke lastes ned. Kilde-URL-en kan være feil eller filen finnes ikke</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Patch-pakken kunne ikke lastes ned. Kilde-URL-en kan være feil, eller filen eksisterer ikke. Trykk for å endre den</string>
+    <string name="sources_management_awaits_download_hint">Patch-pakken er ikke lastet ned ennå. Trykk for å laste den ned</string>
     <string name="sources_management_outdated_manager_badge">Oppdater Morphe</string>
     <string name="sources_management_outdated_manager_hint">Denne kilden er bygget for patcher %1$s, men Morphe %2$s inkluderer patcher %3$s. Oppdater Morphe for å bruke den</string>
     <string name="sources_management_held_back_badge">Krasjet</string>
@@ -393,6 +394,7 @@ Velg hvor APK-filen skal hentes fra"</string>
     <string name="expert_mode_options_customized">Tilpasset</string>
     <string name="expert_mode_patch_required_by_installer">Kreves for det valgte installasjonsmålet</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Brukt likevel, kreves av %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Ikke tilgjengelig for det valgte installasjonsmålet</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Trenger en APK bygget for %s</string>
     <string name="expert_mode_multiple_sources_warning_title">Flere patch-kilder valgt</string>
@@ -807,6 +809,7 @@ Avinstallering vil permanent slette alle appdata"</string>
     <string name="patcher_out_of_memory_message">Patcheren løp tom for minne med en %1$s MB heap. Denne appen er for stor for de valgte patchene. Prøv å patche med færre patch-kilder, eller velg færre patcher</string>
     <string name="install_app_success">Installert vellykket</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Appen er installert, men Morphe kunne ikke legge den til i dine patchede apper</string>
     <string name="install_app_fail">Kunne ikke installere app: %s</string>
     <string name="install_ignore_signature">Installer likevel</string>
     <string name="install_ignore_signature_description">Beholder appdata, men fungerer bare hvis en rotmodul deaktiverer Androids signaturverifisering.</string>

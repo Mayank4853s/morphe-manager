@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Nije bilo mogoče preveriti najnovejše izdaje. Popravljanje z nameščenim paketom še vedno deluje, naslednje preverjanje posodobitve pa bo poskusilo znova</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Paketa s popravki ni bilo mogoče prenesti. Izvorni URL naslov je lahko napačen ali pa datoteka ne obstaja.</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Paketa s popravki ni bilo mogoče prenesti. Izvorni URL naslov je lahko napačen ali pa datoteka ne obstaja. Dotaknite se za spremembo</string>
+    <string name="sources_management_awaits_download_hint">Paket virov še ni bil prenesen. Tapnite za prenos</string>
     <string name="sources_management_outdated_manager_badge">Posodobite Morphe</string>
     <string name="sources_management_outdated_manager_hint">Ta vir je izdelan za popravek %1$s, vendar Morphe %2$s vključuje popravek %3$s. Posodobite Morphe za uporabo</string>
     <string name="sources_management_held_back_badge">Zrušen</string>
@@ -393,6 +394,7 @@ Izberite,  iz kje izbrati APK"</string>
     <string name="expert_mode_options_customized">Prilagojeno</string>
     <string name="expert_mode_patch_required_by_installer">Obvezno za izbrano ciljno namestitev</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Kljub temu uporabljeno, zahtevano s strani %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Ni na voljo za izbrano ciljno namestitev</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Za %s je potreben zgrajen APK</string>
     <string name="expert_mode_multiple_sources_warning_title">Izbranih je več virov popravkov</string>
@@ -807,6 +809,7 @@ Odstranitev bo trajno izbrisala vse podatke aplikacije."</string>
     <string name="patcher_out_of_memory_message">Popravljalnik je porabil ves razpoložljiv pomnilnik z <b>%1$s</b> MB delovnim pomnilnikom. Ta aplikacija je prevelika za izbrane popravke. Poskusite popravljati z manj viri popravkov ali izberite manj popravkov</string>
     <string name="install_app_success">Namestitev je uspela</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Aplikacija je nameščena, vendar je Morphe ni mogel dodati med vaše popravljene aplikacije</string>
     <string name="install_app_fail">Ni uspelo namestiti aplikacije: %s</string>
     <string name="install_ignore_signature">Vseeno namesti</string>
     <string name="install_ignore_signature_description">Ohrani podatke aplikacije, vendar deluje samo, če modul root onemogoči preverjanje podpisa Androida</string>

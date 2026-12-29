@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Најнови издање није могло бити проверено. Крпљење помоћу инсталираног пакета и даље ради, а следећа провера ажурирања ће покушати поново</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Пакет закрпа није могао да се преузме. УРЛ адреса извора може бити неисправна или датотека не постоји</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Пакет за закрпљивање није могао да се преузме. URL извора може бити нетачан или датотека не постоји. Додирните да га промените</string>
+    <string name="sources_management_awaits_download_hint">Скуп закрпки још није преузет. Додирните да га преузмете</string>
     <string name="sources_management_outdated_manager_badge">Ажурирај Морфе</string>
     <string name="sources_management_outdated_manager_hint">Овај извор је направљен за закрпљивач %1$s, али Морфе %2$s укључује закрпљивач %3$s. Ажурирај Морфе да би га користио</string>
     <string name="sources_management_held_back_badge">Пао</string>
@@ -393,6 +394,7 @@
     <string name="expert_mode_options_customized">Прилагођено</string>
     <string name="expert_mode_patch_required_by_installer">Захтевно за изабрану циљну инсталацију</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Ипак примењено, захтева %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Није доступно за изабрану циљну инсталацију</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Потребан је APK изграђен за %s</string>
     <string name="expert_mode_multiple_sources_warning_title">Одабрана су више извора за патч</string>
@@ -807,6 +809,7 @@
     <string name="patcher_out_of_memory_message">Закрпљивач је исцрпео меморију са хипом од %1$s МБ. Ова апликација је превелика за одабране закрпе. Пробајте да закрпите са мање извора закрпа или одаберите мање закрпа</string>
     <string name="install_app_success">Успешно инсталирано</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Апликација је инсталирана, али Morphe није могао да је дода у ваше закрпљене апликације</string>
     <string name="install_app_fail">Није успело инсталирање апликације: %s</string>
     <string name="install_ignore_signature">Ипак инсталирај</string>
     <string name="install_ignore_signature_description">Чува податке апликације, али ради само ако root модул онемогући проверу потписа Андроида</string>

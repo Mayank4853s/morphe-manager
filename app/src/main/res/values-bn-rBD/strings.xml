@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">সর্বশেষ রিলিজটি পরীক্ষা করা যায়নি। ইনস্টল করা বান্ডিল দিয়ে প্যাচিং এখনও কাজ করছে এবং পরবর্তী আপডেট পরীক্ষার সময় পুনরায় চেষ্টা করা হবে</string>
     <string name="sources_management_metadata_unavailable_hint_missing">প্যাচ বান্ডেল ডাউনলোড করা যায়নি। উৎস URL ভুল হতে পারে অথবা ফাইলটি বিদ্যমান নেই</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">প্যাচ বান্ডিলটি ডাউনলোড করা যায়নি। সোর্স URL-টি ভুল হতে পারে অথবা ফাইলটি বিদ্যমান নেই। এটি পরিবর্তন করতে ট্যাপ করুন</string>
+    <string name="sources_management_awaits_download_hint">প্যাচ বান্ডেলটি এখনও ডাউনলোড করা হয়নি। ডাউনলোড করতে ট্যাপ করুন</string>
     <string name="sources_management_outdated_manager_badge">Morphe আপডেট করুন</string>
     <string name="sources_management_outdated_manager_hint">এই উৎসটি প্যাচার %1$s এর জন্য তৈরি করা হয়েছে, কিন্তু Morphe %2$s এ প্যাচার %3$s অন্তর্ভুক্ত রয়েছে। এটি ব্যবহার করার জন্য Morphe আপডেট করুন</string>
     <string name="sources_management_held_back_badge">ক্র্যাশ হয়েছে</string>
@@ -393,6 +394,7 @@
     <string name="expert_mode_options_customized">কাস্টমাইজড</string>
     <string name="expert_mode_patch_required_by_installer">নির্বাচিত ইনস্টল টার্গেটের জন্য এটি প্রয়োজনীয়</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">তবুও প্রয়োগ করা হয়েছে, %s-এর জন্য প্রয়োজনীয়</string>
     <string name="expert_mode_patch_unavailable_for_installer">নির্বাচিত ইনস্টল টার্গেটের জন্য এটি পাওয়া যাচ্ছে না</string>
     <string name="expert_mode_patch_unavailable_for_architecture">%s এর জন্য একটি APK বিল্ড করা প্রয়োজন</string>
     <string name="expert_mode_multiple_sources_warning_title">বহু প্যাচ সোর্স নির্বাচিত</string>
@@ -807,6 +809,7 @@
     <string name="patcher_out_of_memory_message">%1$s MB হিপ মেমোরি ব্যবহার করে প্যাচার রান শেষ হয়ে গেছে। এই অ্যাপটি নির্বাচিত প্যাচগুলির জন্য খুব বড়। কম প্যাচ সোর্স সহ প্যাচিং করার চেষ্টা করুন, অথবা কম প্যাচ নির্বাচন করুন</string>
     <string name="install_app_success">সফলভাবে ইনস্টল করা হয়েছে</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">অ্যাপটি ইনস্টল করা হয়েছে, কিন্তু Morphe আপনার প্যাচ করা অ্যাপের তালিকায় এটি যোগ করতে পারেনি</string>
     <string name="install_app_fail">অ্যাপ ইনস্টল করতে ব্যর্থ: %s</string>
     <string name="install_ignore_signature">তবুও ইনস্টল করুন</string>
     <string name="install_ignore_signature_description">অ্যাপ ডেটা সংরক্ষণ করে, তবে এটি কেবল তখনই কাজ করে যদি একটি রুট মডিউল অ্যান্ড্রয়েডের স্বাক্ষর যাচাইকরণ নিষ্ক্রিয় করে</string>

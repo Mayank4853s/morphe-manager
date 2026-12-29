@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Gatl ekki athuga nýjasta útgáfuna. Patchun með uppsettum pakka virkar enn og næsta uppfærslukall mun reyna aftur</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Ekki tókst að sækja breytistillingapakkann. Vefslóð uppsprettunnar gæti verið röng eða skráin er ekki til</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Ekki tókst að sækja plástrasafnið. Vefslóð uppsprettunnar gæti verið röng eða skráin er ekki til. Ýttu til að breyta henni</string>
+    <string name="sources_management_awaits_download_hint">Plástrapakkinn hefur ekki verið sóttur ennþá. Ýttu til að sækja hann</string>
     <string name="sources_management_outdated_manager_badge">Uppfæra Morphe</string>
     <string name="sources_management_outdated_manager_hint">Þessi uppspretta er smíðuð fyrir plástrara %1$s, en Morphe %2$s inniheldur plástrara %3$s. Uppfærðu Morphe til að nota hana</string>
     <string name="sources_management_held_back_badge">Hrundi</string>
@@ -393,6 +394,7 @@ Veldu hvaðan á að sækja APK-skrána"</string>
     <string name="expert_mode_options_customized">Sérsniðið</string>
     <string name="expert_mode_patch_required_by_installer">Krafist fyrir valið uppsetningarmarkmið</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Beitt engu að síður, krafist af %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Ekki í boði fyrir valið uppsetningarmarkmið</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Þarf að byggja APK fyrir %s</string>
     <string name="expert_mode_multiple_sources_warning_title">Margar heimildir breytistillinga valdar</string>
@@ -806,6 +808,7 @@ Með því að fjarlægja appið eyðast öll gögn þess varanlega"</string>
     <string name="patcher_out_of_memory_message">Plástrarinn kláraði minnið með %1$s MB haug. Þetta app er of stórt fyrir valda plástra. Reyndu að plástra með færri uppsprettum eða veldu færri plástra</string>
     <string name="install_app_success">Uppsett með góðum árangri</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Forritið er uppsett, en Morphe tókst ekki að bæta því við lagfærð forrit þín</string>
     <string name="install_app_fail">Ekki tókst að setja upp app: %s</string>
     <string name="install_ignore_signature">Setja upp samt</string>
     <string name="install_ignore_signature_description">Geymir gögn forritsins, en virkar aðeins ef root-eining slekkur á staðfestingu undirritana í Android</string>

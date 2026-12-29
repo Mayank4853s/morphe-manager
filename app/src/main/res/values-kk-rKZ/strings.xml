@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Соңғы нұсқаны тексеру мүмкін болмады. Орнатылған пакетпен патчтау әлі де жұмыс істейді, ал келесі жаңарту тексеруі қайтадан әрекет етеді</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Патч пакетін жүктеу мүмкін болмады. Дереккөз URL-мекенжайы қате болуы мүмкін немесе файл жоқ</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Патчтар жиынтығын жүктеп алу мүмкін болмады. Дереккөзі URL-мекені қате болуы мүмкін немесе файл жоқ. Өзгерту үшін басыңыз</string>
+    <string name="sources_management_awaits_download_hint">Патч топтамасы әлі жүктелмеген. Жүктеу үшін түртіңіз</string>
     <string name="sources_management_outdated_manager_badge">Morphe-ні жаңарту</string>
     <string name="sources_management_outdated_manager_hint">Бұл дереккөз %1$s патчері үшін жасалған, бірақ Morphe %2$s нұсқасына %3$s патчері кіреді. Оны қолдану үшін Morphe-ні жаңартыңыз</string>
     <string name="sources_management_held_back_badge">Қатемен жабылды</string>
@@ -393,6 +394,7 @@
     <string name="expert_mode_options_customized">Жеке бапталды</string>
     <string name="expert_mode_patch_required_by_installer">Таңдалған орнату нысаны үшін қажетті</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Бәрібір қолданылған, талап етеді: %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Таңдалған орнату нысаны үшін қолжетімді емес</string>
     <string name="expert_mode_patch_unavailable_for_architecture">%s үшін құрастырылған APK қажет</string>
     <string name="expert_mode_multiple_sources_warning_title">Бірнеше патч дереккөзі таңдалды</string>
@@ -807,6 +809,7 @@
     <string name="patcher_out_of_memory_message">Патчердің %1$s МБ үйінді жады таусылды. Бұл қолданба таңдалған патчтар үшін тым үлкен. Патч дереккөздерінің санын азайтып немесе аз патчтарды таңдап қайта көріңіз</string>
     <string name="install_app_success">Сәтті орнатылды</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Қолданба орнатылды, бірақ Morphe оны түзетілген қолданbalарыңызға қоса алмады</string>
     <string name="install_app_fail">Қосымшаны орнату мүмкін болмады: %s</string>
     <string name="install_ignore_signature">Бәрібір орнату</string>
     <string name="install_ignore_signature_description">Қолданба деректерін сақтайды, бірақ бұл тек root модулі Android қолқолтаңбасын тексеруді өшірген жағдайда ғана жұмыс істейді</string>

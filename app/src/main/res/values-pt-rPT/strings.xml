@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Não foi possível verificar a versão mais recente. A aplicação de patches com o pacote instalado ainda funciona, e a próxima verificação de atualização tentará novamente</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Não foi possível transferir o pacote de modificações. A URL da fonte pode estar incorreta ou o ficheiro não existe</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Não foi possível transferir o pacote de modificações. A URL da fonte pode estar incorreta ou o ficheiro não existe. Toque para alterá-la</string>
+    <string name="sources_management_awaits_download_hint">O pacote de patches ainda não foi baixado. Toque para baixá-lo</string>
     <string name="sources_management_outdated_manager_badge">Atualizar Morphe</string>
     <string name="sources_management_outdated_manager_hint">Esta fonte foi criada para o patcher %1$s, mas o Morphe %2$s inclui o patcher %3$s. Atualize o Morphe para utilizá-lo</string>
     <string name="sources_management_held_back_badge">Falhou</string>
@@ -393,6 +394,7 @@ Escolha de onde obter o seu APK"</string>
     <string name="expert_mode_options_customized">Personalizado</string>
     <string name="expert_mode_patch_required_by_installer">Necessário para o alvo de instalação selecionado</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Aplicado mesmo assim, necessário para %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Não disponível para o alvo de instalação selecionado</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Precisa de um APK compilado para %s</string>
     <string name="expert_mode_multiple_sources_warning_title">Várias fontes de modificações selecionadas</string>
@@ -807,6 +809,7 @@ Desinstalar vai apagar permanentemente todos os dados da aplicação."</string>
     <string name="patcher_out_of_memory_message">O patcher ficou sem memória com um heap de %1$s MB. Esta aplicação é demasiado grande para os patches selecionados. Tente aplicar com menos fontes de patch ou selecione menos patches</string>
     <string name="install_app_success">Instalado com sucesso</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">O aplicativo está instalado, mas o Morphe não conseguiu adicioná-lo aos seus aplicativos com patch</string>
     <string name="install_app_fail">Erro ao instalar a aplicação: %s</string>
     <string name="install_ignore_signature">Instalar na mesma</string>
     <string name="install_ignore_signature_description">Mantém os dados da aplicação, mas só funciona se um módulo root desativar a verificação de assinatura do Android</string>

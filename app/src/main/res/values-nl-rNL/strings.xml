@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">De nieuwste release kon niet worden gecontroleerd. Patchen met het geïnstalleerde pakket werkt nog steeds, en bij de volgende updatecontrole wordt het opnieuw geprobeerd</string>
     <string name="sources_management_metadata_unavailable_hint_missing">De patch-bundel kon niet worden gedownload. De bron-URL is mogelijk onjuist of het bestand bestaat niet</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">De patchbundel kon niet worden gedownload. De bron-URL is mogelijk onjuist of het bestand bestaat niet. Tik om deze te wijzigen</string>
+    <string name="sources_management_awaits_download_hint">De patchbundel is nog niet gedownload. Tik om deze te downloaden</string>
     <string name="sources_management_outdated_manager_badge">Update Morphe</string>
     <string name="sources_management_outdated_manager_hint">Deze bron is gebouwd voor patcher %1$s, maar Morphe %2$s bevat patcher %3$s. Update Morphe om deze te gebruiken</string>
     <string name="sources_management_held_back_badge">Gecrasht</string>
@@ -393,6 +394,7 @@ Kies waar de APK vandaan moet worden gehaald"</string>
     <string name="expert_mode_options_customized">Aangepast</string>
     <string name="expert_mode_patch_required_by_installer">Vereist voor het geselecteerde installatiedoel</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Toch toegepast, vereist door %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Niet beschikbaar voor het geselecteerde installatiedoel</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Heeft een APK nodig die is gebouwd voor %s</string>
     <string name="expert_mode_multiple_sources_warning_title">Meerdere patch-bronnen geselecteerd</string>
@@ -807,6 +809,7 @@ Deïnstalleren wist alle app-gegevens permanent."</string>
     <string name="patcher_out_of_memory_message">De patcher is buiten geheugen geraakt met een heap van %1$s MB. Deze app is te groot voor de geselecteerde patches. Probeer te patchen met minder patchbronnen, of selecteer minder patches</string>
     <string name="install_app_success">Succesvol geïnstalleerd</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">De app is geïnstalleerd, maar Morphe kon deze niet toevoegen aan je gepatchte apps</string>
     <string name="install_app_fail">Kon app niet installeren: %s</string>
     <string name="install_ignore_signature">Toch installeren</string>
     <string name="install_ignore_signature_description">Behoudt de app-gegevens, maar werkt alleen als een root-module de handtekeningverificatie van Android uitschakelt.</string>

@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">ບໍ່ສາມາດກວດສອບເວີຊັນຫຼ້າສຸດໄດ້. ການປັບປຸງດ້ວຍຊຸດທີ່ຕິດຕັ້ງໄວ້ຍັງຄົງໃຊ້ງານໄດ້, ແລະ ການກວດສອບການອັບເດດຄັ້ງຕໍ່ໄປຈະພະຍາຍາມອີກຄັ້ງ</string>
     <string name="sources_management_metadata_unavailable_hint_missing">ບໍ່ສາມາດດາວໂຫຼດຊຸດແພດໄດ້. URL ແຫຼ່ງຂໍ້ມູນອາດບໍ່ຖືກຕ້ອງ ຫຼືໄຟລ໌ບໍ່ມີຢູ່</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">ບໍ່ສາມາດດາວໂຫຼດຊຸດແພັດໄດ້. URL ຕົ້ນທາງອາດຈະບໍ່ຖືກຕ້ອງ ຫຼື ໄຟລ໌ບໍ່ມີຢູ່. ແຕະເພື່ອປ່ຽນມັນ</string>
+    <string name="sources_management_awaits_download_hint">ຊຸດ patch ຍັງບໍ່ໄດ້ຖືກດາວໂຫຼດ. ແຕະເພື່ອດາວໂຫຼດ</string>
     <string name="sources_management_outdated_manager_badge">ອັບເດດ Morphe</string>
     <string name="sources_management_outdated_manager_hint">ແຫຼ່ງນີ້ຖືກສ້າງມາສຳລັບ patcher %1$s, ແຕ່ Morphe %2$s ປະກອບມີ patcher %3$s. ກະລຸນາອັບເດດ Morphe ເພື່ອໃຊ້ງານ</string>
     <string name="sources_management_held_back_badge">ຢຸດເຮັດວຽກ</string>
@@ -393,6 +394,7 @@
     <string name="expert_mode_options_customized">ປັບແຕ່ງແລ້ວ</string>
     <string name="expert_mode_patch_required_by_installer">ຈຳເປັນສຳລັບເປົ້າໝາຍການຕິດຕັ້ງທີ່ເລືອກ</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">ນຳໃຊ້ຢ່າງໃດກໍຕາມ, ຕ້ອງການໂດຍ %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">ບໍ່ມີໃຫ້ໃຊ້ສຳລັບເປົ້າໝາຍການຕິດຕັ້ງທີ່ເລືອກ</string>
     <string name="expert_mode_patch_unavailable_for_architecture">ຕ້ອງມີ APK ທີ່ສ້າງຂຶ້ນສຳລັບ %s</string>
     <string name="expert_mode_multiple_sources_warning_title">ເລືອກຫຼາຍແຫຼ່ງຊຸດແພດ</string>
@@ -807,6 +809,7 @@
     <string name="patcher_out_of_memory_message">Patcher ໝົດໜ່ວຍຄວາມຈຳດ້ວຍ heap %1$s MB. ແອັບນີ້ມີຂະໜາດໃຫຍ່ເກີນໄປສຳລັບ patch ທີ່ເລືອກ. ລອງ patch ດ້ວຍແຫຼ່ງ patch ທີ່ໜ້ອຍລົງ, ຫຼື ເລືອກ patch ໃຫ້ໜ້ອຍລົງ</string>
     <string name="install_app_success">ຕິດຕັ້ງສຳເລັດ</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">ແອັບຖືກຕິດຕັ້ງແລ້ວ ແຕ່ Morphe ບໍ່ສາມາດເພີ່ມມັນເຂົ້າໃນແອັບທີ່ຖືກ patch ຂອງທ່ານໄດ້</string>
     <string name="install_app_fail">ຕິດຕັ້ງແອັບລົ້ມເຫຼວ: %s</string>
     <string name="install_ignore_signature">ຕິດຕັ້ງຕໍ່ໄປ</string>
     <string name="install_ignore_signature_description">ຮັກສາຂໍ້ມູນແອັບໄວ້, ແຕ່ຈະເຮັດວຽກໄດ້ກໍ່ຕໍ່ເມື່ອ root module ປິດການກວດສອບລາຍເຊັນຂອງ Android</string>

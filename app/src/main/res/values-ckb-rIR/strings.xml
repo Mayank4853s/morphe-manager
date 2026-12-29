@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">ناوتۆکی نوێترین وەشان نەگاترا. چاککردنەوە بەو کۆمەڵە دامەزراوەیانەی کە جێگیرکراون هێشتا کار دەکات، و لە پشکنینی داهاتووی نوێکردنەوە دووبارە هەوڵ دەدرێت</string>
     <string name="sources_management_metadata_unavailable_hint_missing">نەتوانرا گورزەی پینەکردن دابەزێنرێت. سەرچاوەی بەستەر لەوانەیە هەڵە بێت یان فایلەکە بوونی نەبێت</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">نەتوانرا گورزەی پینەکردن دابەزێنرێت. سەرچاوەی بەستەر لەوانەیە هەڵە بێت یان فایلەکە بوونی نەبێت. کلیک بکە بۆ گۆڕینی</string>
+    <string name="sources_management_awaits_download_hint">بەستەی پاتچ هێشتا داگیرنەکراوە. کرتە بکە بۆ داگرتنی</string>
     <string name="sources_management_outdated_manager_badge">نوێکردنەوەی Morphe</string>
     <string name="sources_management_outdated_manager_hint">ئەم سەرچاوەیە بۆ پاتچەری %1$s دروستکراوە، بەڵام Morphe %2$s پاتچەری %3$s لەخۆ دەگرێت. Morphe نوێ بکەرەوە بۆ بەکارهێنانی</string>
     <string name="sources_management_held_back_badge">تێکچووە</string>
@@ -394,6 +395,7 @@
     <string name="expert_mode_options_customized">تایبەتکراو</string>
     <string name="expert_mode_patch_required_by_installer">پێویستە بۆ ئامانجی دامەزراندنی هەڵبژێردراو</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">بە هەر حاڵ جێبەجێ کرا، پێویستە لەلایەن %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">بەردەست نییە بۆ ئامانجی دامەزراندنی هەڵبژێردراو</string>
     <string name="expert_mode_patch_unavailable_for_architecture">پێویستی بە APKـێکە کە بۆ %s دروستکراوە</string>
     <string name="expert_mode_multiple_sources_warning_title">سەرچاوە هەمەجۆرەکانی پینە دەسنیشان کراوە</string>
@@ -808,6 +810,7 @@
     <string name="patcher_out_of_memory_message">میمۆری پاتچەرەکە تەواو بوو لەگەڵ %1$s MB heap. ئەم ئەپە زۆر گەورەیە بۆ ئەو پاتچانەی هەڵبژێردراون. هەوڵ بدە پاتچ بکەیت بە سەرچاوەی پاتچی کەمتر، یان پاتچی کەمتر هەڵبژێرە</string>
     <string name="install_app_success">بە سەرکەوتوویی دامەزرا</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">ئەپەکە دامەزراوە، بەڵام Morphe نەیتوانی زیادی بکات بۆ ئەپە پاتچکراوەکانت</string>
     <string name="install_app_fail">دامەزراندنی ئەپەکە سەرکەوتوو نەبوو: %s</string>
     <string name="install_ignore_signature">بە هەر حاڵ دامەزرێنە</string>
     <string name="install_ignore_signature_description">داتاکانی ئەپڵیکەیشنەکە دەپارێزێت، بەڵام تەنها ئەگەر مۆدیولێکی root ڕێگری لە پشتڕاستکردنەوەی واژۆی Android بکات ئەوا کاردەکات</string>

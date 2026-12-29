@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Den senaste versionen kunde inte kontrolleras. Patchning med det installerade paketet fungerar fortfarande, och nästa uppdateringskontroll försöker igen</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Det gick inte att ladda ned tilläggsarkivet. Källadressen kan vara felaktig eller så finns inte filen</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Det gick inte att ladda ned tilläggsarkivet. Källadressen kan vara felaktig eller så finns inte filen. Tryck för att ändra den</string>
+    <string name="sources_management_awaits_download_hint">Patchpaketet har inte laddats ner än. Tryck för att ladda ner det</string>
     <string name="sources_management_outdated_manager_badge">Uppdatera Morphe</string>
     <string name="sources_management_outdated_manager_hint">Den här källan är avsedd för modifieringsverktyg %1$s, men i Morphe %2$s ingår modifieringsverktyg %3$s. Uppdatera Morphe om du vill använda den</string>
     <string name="sources_management_held_back_badge">Kraschade</string>
@@ -393,6 +394,7 @@ Välj var dess APK ska hämtas ifrån"</string>
     <string name="expert_mode_options_customized">Anpassad</string>
     <string name="expert_mode_patch_required_by_installer">Krävs för det valda installationsmålet</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Tillämpad ändå, krävs av %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Inte tillgängligt för det valda installationsmålet</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Behöver en APK byggd för %s</string>
     <string name="expert_mode_multiple_sources_warning_title">Flera tilläggskällor har valts</string>
@@ -807,6 +809,7 @@ Om du avinstallerar raderas alla appdata permanent"</string>
     <string name="patcher_out_of_memory_message">Modifieringsverktygets minne tog slut med en heap på %1$s MB. Den här appen är för stor för de valda tilläggen. Försök att modifiera med färre tilläggskällor eller välj färre tillägg</string>
     <string name="install_app_success">Installationen lyckades</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Appen är installerad, men Morphe kunde inte lägga till den i dina patchade appar</string>
     <string name="install_app_fail">Det gick inte att installera appen: %s</string>
     <string name="install_ignore_signature">Installera ändå</string>
     <string name="install_ignore_signature_description">Behåller appens data, men fungerar bara om en rotmodul inaktiverar Androids signaturverifiering</string>

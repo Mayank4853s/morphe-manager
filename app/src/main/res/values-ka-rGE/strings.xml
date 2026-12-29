@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">უახლეს რელიზზე შემოწმება ვერ მოხერხდა. დაინსტალირებული პაკეტის გამოყენებით პატჩირება კვლავ მუშაობს, ხოლო განახლების შემდეგი შემოწმებისას სისტემა ხელახლა სცადებს ამას</string>
     <string name="sources_management_metadata_unavailable_hint_missing">პატჩის პაკეტის ჩამოტვირთვა ვერ მოხერხდა. შესაძლოა წყაროს URL არასწორია ან ფაილი არ არსებობს</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">პატჩების პაკეტის ჩამოტვირთვა ვერ მოხერხდა. შესაძლოა წყაროს URL არასწორია ან ფაილი არ არსებობს. შეცვლისთვის დააჭირეთ</string>
+    <string name="sources_management_awaits_download_hint">პატჩების პაკეტი ჯერ არ არის ჩამოტვირთული. შეეხეთ მის ჩამოსატვირთად</string>
     <string name="sources_management_outdated_manager_badge">განაახლეთ Morphe</string>
     <string name="sources_management_outdated_manager_hint">ეს წყარო შექმნილია პატჩერის %1$s-ისთვის, მაგრამ Morphe %2$s მოიცავს პატჩერს %3$s. მისი გამოსაყენებლად განაახლეთ Morphe</string>
     <string name="sources_management_held_back_badge">გატეხილია</string>
@@ -393,6 +394,7 @@
     <string name="expert_mode_options_customized">მორგებული</string>
     <string name="expert_mode_patch_required_by_installer">აუცილებელია არჩეული ინსტალაციის მიზნისთვის</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">მაინც იყო გამოყენებული, საჭიროა %s-ის მიერ</string>
     <string name="expert_mode_patch_unavailable_for_installer">ხელმისაწვდომი არ არის არჩეული ინსტალაციის მიზნისთვის</string>
     <string name="expert_mode_patch_unavailable_for_architecture">საჭიროა %s-ისთვის შექმნილი APK</string>
     <string name="expert_mode_multiple_sources_warning_title">შერჩეულია პატჩების რამდენიმე წყარო</string>
@@ -807,6 +809,7 @@
     <string name="patcher_out_of_memory_message">პატჩერს მეხსიერება გაუთავდა %1$s მბ-იანი heap-ით. ეს აპლიკაცია ძალიან დიდია არჩეული პატჩებისთვის. სცადეთ პატჩირება ნაკლები პატჩის წყაროთი ან შეირჩიეთ ნაკლები პატჩი</string>
     <string name="install_app_success">წარმატებით დაინსტალირდა</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">აპი დაინსტალირებულია, მაგრამ Morphe-ს არ შეუძლია მისი დამატება თქვენს პატჩირებულ აპებში</string>
     <string name="install_app_fail">აპლიკაციის ინსტალაცია ვერ მოხერხდა: %s</string>
     <string name="install_ignore_signature">ინსტალაცია მაინც</string>
     <string name="install_ignore_signature_description">ინახავს აპლიკაციის მონაცემებს, მაგრამ მუშაობს მხოლოდ იმ შემთხვევაში, თუ root მოდული თიშავს Android-ის ხელმოწერის ვერიფიკაციას</string>

@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Oxirgi versiyani tekshirib bo\'lmadi. O\'rnatilgan paket bilan yamama qilish hali ham ishlaydi va keyingi yangilanish tekshiruvi qayta urinib ko\'radi</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Patch to‘plamini yuklab olish imkoniyati yo‘q. Manba URL noto‘g‘ri yoki fayl mavjud emas</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Patch paketi yuklab olunamadi. Manba URL manzili noto\"g\'ri bo\'lishi mumkin yoki fayl mavjud emas. Uni o\'zgartirish uchun bosing</string>
+    <string name="sources_management_awaits_download_hint">Patch to‘plami hali yuklab olinmagan. Yuklab olish uchun bosing</string>
     <string name="sources_management_outdated_manager_badge">Morphe ni yangilang</string>
     <string name="sources_management_outdated_manager_hint">Ushbu manba %1$s yamoqchisi uchun yaratilgan, lekin Morphe %2$s %3$s yamoqchisini o\'z ichiga oladi. Undan foydalanish uchun Morphe ni yangilang</string>
     <string name="sources_management_held_back_badge">Ishdan chiqdi</string>
@@ -393,6 +394,7 @@ Uning APK faylini qayerdan olishni tanlang"</string>
     <string name="expert_mode_options_customized">Moslashtirilgan</string>
     <string name="expert_mode_patch_required_by_installer">Tanlangan oʻrnatish maqsadi uchun talab etiladi</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Baribir qo‘llanildi, talab qilinadi: %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Tanlangan oʻrnatish maqsadi uchun mavjud emas</string>
     <string name="expert_mode_patch_unavailable_for_architecture">%s uchun APK yaratilishi kerak</string>
     <string name="expert_mode_multiple_sources_warning_title">Bir nechta patch manbalari tanlandi</string>
@@ -807,6 +809,7 @@ O‘chirish barcha ilova ma'lumotlarini butunlay o‘chirib tashlaydi"</string>
     <string name="patcher_out_of_memory_message">Patcher %1$s MB xotira maydoni bilan xotirasi tugadi. Bu ilova tanlangan patchlar uchun juda katta. Kamroq patch manbalari bilan patchlashga urinib ko\'ring yoki kamroq patchlarni tanlang.</string>
     <string name="install_app_success">O‘rnatish muvaffaqiyatli yakunlandi</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Ilova o‘rnatildi, lekin Morphe uni patchlangan ilovalaringizga qo‘sha olmadi</string>
     <string name="install_app_fail">Ilovni o‘rnatishda xatolik: %s</string>
     <string name="install_ignore_signature">Bari bir o\'rnatish</string>
     <string name="install_ignore_signature_description">Ilova maʼlumotlarini saqlaydi, lekin faqat root modul Androidʼning imzo tekshiruvini oʻchirib qoʻyganida ishlaydi.</string>

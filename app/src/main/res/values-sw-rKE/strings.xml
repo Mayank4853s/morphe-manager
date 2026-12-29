@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Toleo la hivi karibuni halikuweza kukaguliwa. Kupakia kwa kifurushi kilichosakinishwa bado inafanya kazi, na ukaguzi wa sasisho ujao utajaribu tena</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Bundle ya patch haikuweza kupakuliwa. URL ya chanzo inaweza kuwa si sahihi au faili haipo</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Kifurushi cha patch hakikuweza kupakuliwa. URL ya chanzo inaweza kuwa si sahihi au faili haipo. Gusa ili kuibadilisha</string>
+    <string name="sources_management_awaits_download_hint">Kifurushi cha viraka bado hakijapakuliwa. Gusa ili kukipakua</string>
     <string name="sources_management_outdated_manager_badge">Sasisha Morphe</string>
     <string name="sources_management_outdated_manager_hint">Chanzo hiki kimeundwa kwa ajili ya patcher %1$s, lakini Morphe %2$s inajumuisha patcher %3$s. Sasisha Morphe ili kuitumia</string>
     <string name="sources_management_held_back_badge">Kimefeli</string>
@@ -393,6 +394,7 @@ Chagua mahali pa kuchukulia APK yake"</string>
     <string name="expert_mode_options_customized">Iliyoboreshwa</string>
     <string name="expert_mode_patch_required_by_installer">Inahitajika kwa lengo la usakinishaji lililochaguliwa</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Imetumika hata hivyo, inahitajika na %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Haikupatikana kwa lengo la usakinishaji lililochaguliwa</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Inahitaji APK iliyojengwa kwa ajili ya %s</string>
     <string name="expert_mode_multiple_sources_warning_title">Vyanzo vingi vya patch vimechaguliwa</string>
@@ -807,6 +809,7 @@ Kuondoa programu kutaondoa data zote za programu kabisa"</string>
     <string name="patcher_out_of_memory_message">Patcher imeishiwa na kumbukumbu ikiwa na heap ya %1$s MB. Programu hii ni kubwa mno kwa patch zilizochaguliwa. Jaribu kufanya patch kwa vyanzo vichache vya patch, au chagua patch chache</string>
     <string name="install_app_success">Imesakinishwa kwa mafanikio</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Programu imesakinishwa, lakini Morphe haikuweza kuiongeza kwenye programu zako zilizobadilishwa</string>
     <string name="install_app_fail">Imeshindwa kusakinisha programu: %s</string>
     <string name="install_ignore_signature">Sakinisha hata hivyo</string>
     <string name="install_ignore_signature_description">Inahifadhi data ya programu, lakini inafanya kazi tu ikiwa moduli ya root itazima uhakiki wa saini ya Android</string>

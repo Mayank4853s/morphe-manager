@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Акыркы чыгарылышын текшерүү мүмкүн болгон жок. Орнотулган пакет менен жамалоо дагы деле иштейт, ал эми кийинки жаңыртуу текшерүүсү кайрадан аракет кылат</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Патч пакетин жүктөө мүмкүн болгон жок. Булактын URL дареги ката болушу мүмкүн же файл жок</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Патч топтомун жүктөө мүмкүн болгон жок. Булак URL-дарегі туура эмес болушу мүмкүн же файл жок. Өзгөртүү үчүн басыңыз</string>
+    <string name="sources_management_awaits_download_hint">Патч топтому азырынча жүктөлгөн эмес. Жүктөө үчүн басыңыз</string>
     <string name="sources_management_outdated_manager_badge">Morphe колдонмосун жаңыртоо</string>
     <string name="sources_management_outdated_manager_hint">Бул булак %1$s патчери үчүн түзүлгөн, бирок Morphe %2$s патчер %3$s камтыйт. Аны колдонуу үчүн Morphe\'ни жаңылаңыз</string>
     <string name="sources_management_held_back_badge">Бузулду</string>
@@ -393,6 +394,7 @@
     <string name="expert_mode_options_customized">Ылайыкташтырылган</string>
     <string name="expert_mode_patch_required_by_installer">Тандалган орнотуу максаты үчүн талап кылынат</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Барыбир колдонулду, аны талап кылган: %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Тандалган орнотуу максаты үчүн жеткиликтүү эмес</string>
     <string name="expert_mode_patch_unavailable_for_architecture">%s үчүн APK түзүү керек</string>
     <string name="expert_mode_multiple_sources_warning_title">Бир нече патч булактары тандалды</string>
@@ -807,6 +809,7 @@
     <string name="patcher_out_of_memory_message">Патчердин %1$s MB үймөк эс тутуму түгөндү. Бул колдонмо тандалган патчтар үчүн өтө чоң. Азыраак патч булактарын колдонуп көрүңүз же патчтардын санын азайтыңыз</string>
     <string name="install_app_success">Ийгиликтүү орнотулду</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Колдонмо орнотулду, бирок Morphe аны патчталган колдонмолоруңузга кошо алган жок</string>
     <string name="install_app_fail">Тиркемени орнотуу мүмкүн болгон жок: %s</string>
     <string name="install_ignore_signature">Баары бир орнотуу</string>
     <string name="install_ignore_signature_description">Тиркеменин маалыматтарын сактайт, бирок бул root модулу Android\'дин кол тамгасын текшерүүнү өчүрүндө гана иштейт</string>

@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Չհաջողվեց ստուգել վերջին թողարկումը: Տեղադրված փաթեթի միջոցով թարմացումը դեռևս աշխատում է, իսկ հաջորդ ստուգման ժամանակ փորձը կկրկնվի</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Փոփոխությունների փաթեթը հնարավոր չեղավ ներբեռնել: Աղբյուրի URL-ը կարող է լինել սխալ, կամ ֆայլը գոյություն չունի</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Թարմացման փաթեթը հնարավոր չեղավ ներբեռնել: Աղբյուրի URL-ը կարող է լինել սխալ, կամ ֆայլը գոյություն չունի: Պատկերեք փոփոխելու համար</string>
+    <string name="sources_management_awaits_download_hint">Պատչերի փաթեթը դեռ ներբեռնված չէ: Հպեք՝ այն ներբեռնելու համար</string>
     <string name="sources_management_outdated_manager_badge">Թարմացնել Morphe-ը</string>
     <string name="sources_management_outdated_manager_hint">Այս աղբյուրը ստեղծված է %1$s փաթեթավորիչի համար, սակայն Morphe %2$s-ը ներառում է %3$s փաթեթավորիչը: Թարմացրեք Morphe-ը դրա համար</string>
     <string name="sources_management_held_back_badge">Բռնվել է</string>
@@ -393,6 +394,7 @@
     <string name="expert_mode_options_customized">Անհատականացված</string>
     <string name="expert_mode_patch_required_by_installer">Պահանջվում է ընտրված տեղադրման թիրախի համար</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Կիրառված է, այնուամենայնիվ, պահանջվում է %s-ի կողմից</string>
     <string name="expert_mode_patch_unavailable_for_installer">Հասանելի չէ ընտրված տեղակայման թիրախի համար</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Անհրաժեշտ է %s-ի համար ստեղծված APK</string>
     <string name="expert_mode_multiple_sources_warning_title">Ընտրված են փեթչի մի քանի աղբյուրներ</string>
@@ -807,6 +809,7 @@
     <string name="patcher_out_of_memory_message">Փաթեթավորողի հիշողությունը սպառվեց %1$s ՄԲ heap-ի դեպքում: Այս հավելվածը չափազանց մեծ է ընտրված փաթեթների համար: Փորձեք փաթեթավորել ավելի քիչ աղբյուրներով կամ ընտրեք ավելի քիչ փաթեթներ</string>
     <string name="install_app_success">Հաջողությամբ տեղադրվեց</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Հավելվածը տեղադրված է, բայց Morphe-ը չկարողացավ այն ավելացնել ձեր պատչված հավելվածների ցանկում</string>
     <string name="install_app_fail">Չհաջողվեց տեղադրել հավելվածը. %s</string>
     <string name="install_ignore_signature">Այնուամենայնիվ տեղադրել</string>
     <string name="install_ignore_signature_description">Պահպանում է հավելվածի տվյալները, բայց աշխատում է միայն, եթե root մոդուլը անջատում է Android-ի ստորագրության ստուգումը</string>

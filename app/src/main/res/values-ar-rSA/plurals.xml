@@ -184,16 +184,16 @@
     </plurals>
     <plurals name="batch_delete_summary">
         <item quantity="zero">تم حذف %s تطبيق</item>
-        <item quantity="one">تم حذف تطبيق %s</item>
-        <item quantity="two">تم حذف تطبيقين %s</item>
+        <item quantity="one">تم حذف %s تطبيق</item>
+        <item quantity="two">تم حذف %s تطبيق</item>
         <item quantity="few">تم حذف %s تطبيقات</item>
         <item quantity="many">تم حذف %s تطبيق</item>
         <item quantity="other">تم حذف %s تطبيقات</item>
     </plurals>
     <plurals name="batch_delete_confirm_title">
         <item quantity="zero">حذف %s تطبيقات؟</item>
-        <item quantity="one">حذف تطبيق %s؟</item>
-        <item quantity="two">حذف تطبيقين %s؟</item>
+        <item quantity="one">حذف %s تطبيق؟</item>
+        <item quantity="two">حذف %s تطبيق؟</item>
         <item quantity="few">حذف %s تطبيقات؟</item>
         <item quantity="many">حذف %s تطبيقات؟</item>
         <item quantity="other">حذف %s تطبيق؟</item>

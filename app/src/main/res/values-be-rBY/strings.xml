@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Не ўдалося праверыць апошні рэліз. Патчынг з усталяваным пакетам усё яшчэ працуе, а пры наступнай праверы абнаўлення спроба будзе паўторна</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Не ўдалося спампаваць пакет патчаў. Магчыма, URL-адрас крыніцы няправільны або файл не існуе</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Не ўдалося спампаваць пакет патчаў. Магчыма, URL крыніцы няправільны або файл не існуе. Націсніце, каб змяніць яго</string>
+    <string name="sources_management_awaits_download_hint">Патч-пакет яшчэ не загружаны. Націсніце, каб загрузіць яго</string>
     <string name="sources_management_outdated_manager_badge">Абнавіць Morphe</string>
     <string name="sources_management_outdated_manager_hint">Гэтая крыніца створана для патчара %1$s, але Morphe %2$s уключае патчар %3$s. Абнавіце Morphe, каб выкарыстоўваць яе</string>
     <string name="sources_management_held_back_badge">Збой</string>
@@ -394,6 +395,7 @@
     <string name="expert_mode_options_customized">Карыстальніцкае</string>
     <string name="expert_mode_patch_required_by_installer">Патрабуецца для выбранай мэты ўсталёўкі</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Ўсё роўна прымянёна, патрабуецца %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Не даступна для выбранай мэты ўсталёўкі</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Патрабуецца APK, створаны для %s</string>
     <string name="expert_mode_multiple_sources_warning_title">Выбрана некалькі крыніц патчаў</string>
@@ -808,6 +810,7 @@
     <string name="patcher_out_of_memory_message">У патчара скончылася памяць з кучай %1$s МБ. Гэтая праграма занадта вялікая для выбраных патчаў. Паспрабуйце правесці патчынг з меншай колькасцю крыніц патчаў або выберыце менш патчаў</string>
     <string name="install_app_success">Паспяхова усталявана</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Праграма ўсталявана, але Morphe не змагла дадаць яе ў вашы прапатчаныя праграмы</string>
     <string name="install_app_fail">Не ўдалося ўсталяваць праграму: %s</string>
     <string name="install_ignore_signature">Усё роўна ўсталяваць</string>
     <string name="install_ignore_signature_description">Захоўвае даныя праграмы, але працуе толькі ў выпадку, калі root-модуль адключае праверку подпісу Android</string>

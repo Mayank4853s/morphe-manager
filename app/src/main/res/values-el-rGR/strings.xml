@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Δεν ήταν δυνατός ο έλεγχος για την τελευταία έκδοση. Η εφαρμογή διορθώσεων με το εγκατεστημένο πακέτο εξακολουθεί να λειτουργεί και ο επόμενος έλεγχος ενημερώσεων θα δοκιμάσει ξανά</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Δεν ήταν δυνατή η λήψη της δέσμης τροποποιήσεων. Η διεύθυνση URL της πηγής ενδέχεται να είναι λανθασμένη ή το αρχείο να μην υπάρχει</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Δεν ήταν δυνατή η λήψη της δέσμης τροποποιήσεων. Η διεύθυνση URL της πηγής ενδέχεται να είναι λανθασμένη ή το αρχείο να μην υπάρχει. Πατήστε για να την αλλάξετε</string>
+    <string name="sources_management_awaits_download_hint">Το πακέτο patch δεν έχει ληφθεί ακόμη. Πατήστε για λήψη του</string>
     <string name="sources_management_outdated_manager_badge">Ενημέρωση Morphe</string>
     <string name="sources_management_outdated_manager_hint">Αυτή η πηγή έχει δημιουργηθεί για το πρόγραμμα τροποποίησης %1$s, αλλά το Morphe %2$s περιλαμβάνει το %3$s. Ενημερώστε το Morphe για να τη χρησιμοποιήσετε</string>
     <string name="sources_management_held_back_badge">Προέκυψε κατάρρευση</string>
@@ -393,6 +394,7 @@
     <string name="expert_mode_options_customized">Προσαρμοσμένο</string>
     <string name="expert_mode_patch_required_by_installer">Απαιτείται για τον επιλεγμένο προορισμό εγκατάστασης</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Εφαρμόστηκε ούτως ή άλλως, απαιτείται από το %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Δεν διατίθεται για τον επιλεγμένο προορισμό εγκατάστασης</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Απαιτείται η δημιουργία APK για %s</string>
     <string name="expert_mode_multiple_sources_warning_title">Επιλέχθηκαν πολλαπλές πηγές τροποποιήσεων</string>
@@ -807,6 +809,7 @@
     <string name="patcher_out_of_memory_message">Το πρόγραμμα τροποποίησης εξάντλησε τη μνήμη με έναν σωρό μνήμης %1$s MB. Αυτή η εφαρμογή είναι πολύ μεγάλη για τις επιλεγμένες τροποποιήσεις. Δοκιμάστε να τροποποιήσετε με λιγότερες πηγές ή επιλέξτε λιγότερες τροποποιήσεις</string>
     <string name="install_app_success">Επιτυχής εγκατάσταση</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Η εφαρμογή εγκαταστάθηκε, αλλά το Morphe δεν μπόρεσε να την προσθέσει στις εφαρμογές με patch σας</string>
     <string name="install_app_fail">Αποτυχία εγκατάστασης εφαρμογής: %s</string>
     <string name="install_ignore_signature">Εγκατάσταση ούτως ή άλλως</string>
     <string name="install_ignore_signature_description">Διατηρεί τα δεδομένα της εφαρμογής, αλλά λειτουργεί μόνο αν μια μονάδα root απενεργοποιήσει την επαλήθευση υπογραφής του Android</string>

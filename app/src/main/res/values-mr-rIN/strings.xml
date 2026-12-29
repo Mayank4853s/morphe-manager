@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">ताज्या रिलीजची तपासणी होऊ शकली नाही. स्थापित बंडलसह पॅचिंग अजूनही चालू आहे, आणि पुढील अपडेट तपासणी पुन्हा प्रयत्न करेल</string>
     <string name="sources_management_metadata_unavailable_hint_missing">पॅच बंडल डाउनलोड करता आले नाही. स्रोत URL चुकीचा असू शकतो किंवा फाइल अस्तित्वात नाही</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">पॅच बंडल डाउनलोड करता आले नाही. स्रोत URL चुकीचा असू शकतो किंवा फाइल अस्तित्वात नाही. ते बदलण्यासाठी टॅप करा</string>
+    <string name="sources_management_awaits_download_hint">पॅच बंडल अजून डाउनलोड झालेले नाही. ते डाउनलोड करण्यासाठी टॅप करा</string>
     <string name="sources_management_outdated_manager_badge">Morphe अद्यतनित करा</string>
     <string name="sources_management_outdated_manager_hint">हा स्रोत पॅचर %1$s साठी तयार केला आहे, परंतु Morphe %2$s मध्ये पॅचर %3$s समाविष्ट आहे. ते वापरण्यासाठी Morphe अद्यतनित करा</string>
     <string name="sources_management_held_back_badge">क्रॅश झाले</string>
@@ -393,6 +394,7 @@
     <string name="expert_mode_options_customized">सानुकूलित</string>
     <string name="expert_mode_patch_required_by_installer">निवडलेल्या इन्स्टॉल टार्गेटसाठी आवश्यक</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">तरीही लागू केले, यासाठी आवश्यक: %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">निवडलेल्या इन्स्टॉल टार्गेटसाठी उपलब्ध नाही</string>
     <string name="expert_mode_patch_unavailable_for_architecture">%s साठी APK बिल्ड करणे आवश्यक आहे</string>
     <string name="expert_mode_multiple_sources_warning_title">एकापेक्षा जास्त पॅच स्रोत निवडले आहेत</string>
@@ -806,6 +808,7 @@
     <string name="patcher_out_of_memory_message">%1$s MB हीपसह पॅचरची मेमरी संपली आहे. हे ॲप निवडलेल्या पॅचेससाठी खूप मोठे आहे. कमी पॅच स्रोतांसह पॅच करण्याचा प्रयत्न करा किंवा कमी पॅचेस निवडा</string>
     <string name="install_app_success">इंस्टॉल यशस्वी झाले</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">अॅप इंस्टॉल झाले आहे, पण Morphe ते तुमच्या पॅच केलेल्या अॅप्समध्ये जोडू शकले नाही</string>
     <string name="install_app_fail">ॲप इंस्टॉल करण्यात अयशस्वी: %s</string>
     <string name="install_ignore_signature">तरीही स्थापित करा</string>
     <string name="install_ignore_signature_description">अॅप डेटा ठेवते, परंतु केवळ तेव्हाच कार्य करते जेव्हा रूट मॉड्यूल Android ची सही पडताळणी अक्षम करते.</string>

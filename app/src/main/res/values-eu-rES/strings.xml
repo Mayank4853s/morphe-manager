@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Azken bertsioa ezin izan da egiaztatu. Instalatutako paketearekin patching egiteak oraindik funtzionatzen du, eta hurrengo eguneratze-egiaztapenak berriro saiatuko da</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Patch-bundle-a ezin izan da deskargatu. Iturri-URLa okerra izan daiteke edo fitxategia ez dago</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Patch-bundlea ezin da deskargatu. Iturriaren URLa okerra izan daiteke edo fitxategia ez da existitzen. Sakatu aldatzeko</string>
+    <string name="sources_management_awaits_download_hint">Patch paketea oraindik ez da deskargatu. Sakatu deskargatzeko</string>
     <string name="sources_management_outdated_manager_badge">Eguneratu Morphe</string>
     <string name="sources_management_outdated_manager_hint">Iturri hau %1$s patcherrarentzat egin da, baina Morphe %2$s-ek %3$s patcherra dauka. Eguneratu Morphe erabiltzeko</string>
     <string name="sources_management_held_back_badge">Crash egin du</string>
@@ -393,6 +394,7 @@ Aukeratu non hartu APK-a"</string>
     <string name="expert_mode_options_customized">Pertsonalizatua</string>
     <string name="expert_mode_patch_required_by_installer">Hautatutako instalazio helburuetarako beharrezkoa</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Hala ere aplikatuta, honako hauek behar dute: %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Ez dago eskuragarri hautatutako instalazio helburuetarako</string>
     <string name="expert_mode_patch_unavailable_for_architecture">%s rakuin buildatutako APK bat behar du</string>
     <string name="expert_mode_multiple_sources_warning_title">Iturri anitz hautatuta</string>
@@ -807,6 +809,7 @@ Desinstalatzeak aplikazioaren datu guztiak betiko ezabatuko ditu"</string>
     <string name="patcher_out_of_memory_message">Patcher-ak memoria agortu du %1$s MB heap-arekin. Aplikazio hau handiegia da hautatutako patch-entzat. Saiatu patch-iturri gutxiagorekin, edo hautatu patch gutxiago</string>
     <string name="install_app_success">Ongi instalatu da</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Aplikazioa instalatuta dago, baina Morphek ezin izan du zure parcheatutako aplikazioen artean gehitu</string>
     <string name="install_app_fail">Aplikazioa instalatzeak huts egin du: %s</string>
     <string name="install_ignore_signature">Instalatu hala ere</string>
     <string name="install_ignore_signature_description">Aplikazioaren datuak gordetzen ditu, baina root modulu batek Androiden sinadura egiaztapena desaktibatzen badu bakarrik funtzionatzen du</string>

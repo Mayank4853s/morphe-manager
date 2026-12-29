@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">የቅርብ ጊዜው ልቀት መፈተሽ አልቻለም። ከተጫነው ጥቅል ጋር ማስተካከያ ማድረግ አሁንም ይሠራል፣ እና የሚቀጥለው የዘመና aggiornamento ፍተሻ እንደገና ይሞክራል</string>
     <string name="sources_management_metadata_unavailable_hint_missing">የፓች ባንድሉን ማውረድ አልተቻለም። የምንጭ URL ስህተት ሊሆን ይችላል ወይም ፋይሉ የለም</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">የፓች ባንድሉ ሊወርድ አልቻለም። የምንጩ URL ስህተት ሊሆን ይችላል ወይም ፋይሉ የለም። ለመቀየር ይጫኑ</string>
+    <string name="sources_management_awaits_download_hint">የፕላስተር ቅርቅቡ እስካሁን አልወረደም። ለማውረድ ነካ ያድርጉት</string>
     <string name="sources_management_outdated_manager_badge">Morpheን ያዘምኑ</string>
     <string name="sources_management_outdated_manager_hint">ይህ ምንጭ ለፓቸር %1$s የተገነባ ነው፣ ነገር ግን Morphe %2$s ፓቸር %3$sን ያካትታል። ለመጠቀም Morpheን አዘምን</string>
     <string name="sources_management_held_back_badge">ተበላሽቷል</string>
@@ -393,6 +394,7 @@
     <string name="expert_mode_options_customized">የተበጀ</string>
     <string name="expert_mode_patch_required_by_installer">ለተመረጠው የጫኚ ኢላማ አስፈላጊ ነው</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">ለማንኛውም ተተግብሯል፣ በ%s ያስፈልጋል</string>
     <string name="expert_mode_patch_unavailable_for_installer">ለተመረጠው የጫኚ ኢላማ አይገኝም</string>
     <string name="expert_mode_patch_unavailable_for_architecture">ለ %s የተገነባ APK ያስፈልጋል</string>
     <string name="expert_mode_multiple_sources_warning_title">በርካታ የፓች ምንጮች ተመርጠዋል</string>
@@ -807,6 +809,7 @@
     <string name="patcher_out_of_memory_message">ፓቸሩ በ %1$s MB ሂፕ ሜሞሪ አቅም አልቋል። ይህ አፕሊኬሽን ለተመረጡት ፓቾች በጣም ትልቅ ነው። በጥቂት የፓች ምንጮች በመጠቀም ይሞክሩ፣ ወይም ጥቂት ፓቾችን ይምረጡ</string>
     <string name="install_app_success">በስኬት ተጭኗል</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">መተግበሪያው ተጭኗል፣ ነገር ግን Morphe ወደ ተጣራ መተግበሪያዎችህ ማከል አልቻለም</string>
     <string name="install_app_fail">መተግበሪያውን ለመጫን አልተቻለም: %s</string>
     <string name="install_ignore_signature">ያም ሆኖ ይጫኑ</string>
     <string name="install_ignore_signature_description">የመተግበሪያውን መረጃ ይይዛል፣ ነገር ግን የሚሠራው የሩት ሞጁል የአንድሮይድን የፊርማ ማረጋገጫ ካገደ ብቻ ነው</string>

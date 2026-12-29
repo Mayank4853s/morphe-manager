@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">לא ניתן היה לבדוק את הגרסה האחרונה. תיקון באמצעות החבילה המותקנת עדיין עובד, והבדיקה הבאה לעדכונים תנסה שוב</string>
     <string name="sources_management_metadata_unavailable_hint_missing">לא ניתן להוריד את חבילת התיקון. כתובת ה-URL של המקור עשויה להיות שגויה או שהקובץ אינו קיים</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">לא ניתן היה להוריד את חבילת התיקונים. ייתכן שכתובת ה-URL של המקור אינה נכונה או שהקובץ אינו קיים. לחץ כדי לשנות אותה</string>
+    <string name="sources_management_awaits_download_hint">חבילת התיקונים עדיין לא הורדה. הקש כדי להורידה</string>
     <string name="sources_management_outdated_manager_badge">עדכן Morphe</string>
     <string name="sources_management_outdated_manager_hint">מקור זה נבנה עבור patcher %1$s, אך Morphe %2$s כוללת את patcher %3$s. עדכן את Morphe כדי להשתמש בו</string>
     <string name="sources_management_held_back_badge">קרס</string>
@@ -393,6 +394,7 @@
     <string name="expert_mode_options_customized">מותאם אישית</string>
     <string name="expert_mode_patch_required_by_installer">נדרש עבור יעד ההתקנה הנבחר</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">הוחל בכל זאת, נדרש על ידי %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">לא זמין עבור יעד ההתקנה הנבחר</string>
     <string name="expert_mode_patch_unavailable_for_architecture">נדרש APK שנבנה עבור %s</string>
     <string name="expert_mode_multiple_sources_warning_title">נבחרו מקורות טלאים מרובים</string>
@@ -807,6 +809,7 @@
     <string name="patcher_out_of_memory_message">המתקן אזל לו הזיכרון עם ערימת זיכרון של %1$s MB. האפליקציה גדולה מדי עבור התיקונים שנבחרו. נסה לתקן עם פחות מקורות תיקונים, או בחר פחות תיקונים</string>
     <string name="install_app_success">הותקן בהצלחה</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">האפליקציה מותקנת, אך Morphe לא הצליחה להוסיף אותה לאפליקציות המתוקנות שלך</string>
     <string name="install_app_fail">נכשל להתקין את האפליקציה: %s</string>
     <string name="install_ignore_signature">התקן בכל זאת</string>
     <string name="install_ignore_signature_description">שומר על נתוני האפליקציה, אך עובד רק אם מודול root מבטל את אימות החתימה של Android</string>

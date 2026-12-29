@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Die neueste Version konnte nicht überprüft werden. Das Patchen mit dem installierten Bundle funktioniert weiterhin, und beim nächsten Update-Check wird es erneut versucht</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Das Patch-Bundle konnte nicht heruntergeladen werden. Die Quell-URL ist möglicherweise falsch oder die Datei existiert nicht</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Das Patch-Bundle konnte nicht heruntergeladen werden. Die Quell-URL ist möglicherweise falsch oder die Datei existiert nicht. Tippe hier, um sie zu ändern</string>
+    <string name="sources_management_awaits_download_hint">Das Patch-Bundle wurde noch nicht heruntergeladen. Tippen, um es herunterzuladen</string>
     <string name="sources_management_outdated_manager_badge">Morphe aktualisieren</string>
     <string name="sources_management_outdated_manager_hint">Diese Quelle ist für die Patcher-Version %1$s erstellt, aber Morphe %2$s enthält die Version %3$s. Aktualisieren Sie Morphe, um diese zu verwenden.</string>
     <string name="sources_management_held_back_badge">Abgestürzt</string>
@@ -393,6 +394,7 @@ Wähle aus, woher die APK bezogen werden soll"</string>
     <string name="expert_mode_options_customized">Angepasst</string>
     <string name="expert_mode_patch_required_by_installer">Für das ausgewählte Installationsziel erforderlich</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Trotzdem angewendet, erforderlich für %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Nicht verfügbar für das ausgewählte Installationsziel</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Benötigt eine für %s erstellte APK</string>
     <string name="expert_mode_multiple_sources_warning_title">Mehrere Patch-Quellen ausgewählt</string>
@@ -808,6 +810,7 @@ Durch die Deinstallation werden alle App-Daten dauerhaft gelöscht"</string>
     <string name="patcher_out_of_memory_message">Der Patcher hat den Arbeitsspeicher mit einem %1$s MB-Heap erschöpft. Diese App ist zu groß für die ausgewählten Patches. Versuche, mit weniger Patch-Quellen zu patchen, oder wähle weniger Patches aus</string>
     <string name="install_app_success">Erfolgreich installiert</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Die App ist installiert, aber Morphe konnte sie nicht zu deinen gepatchten Apps hinzufügen</string>
     <string name="install_app_fail">Installation der App fehlgeschlagen: %s</string>
     <string name="install_ignore_signature">Trotzdem installieren</string>
     <string name="install_ignore_signature_description">Behält die App-Daten, funktioniert aber nur, wenn ein Root-Modul die Signaturprüfung von Android deaktiviert</string>

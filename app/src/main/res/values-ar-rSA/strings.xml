@@ -575,7 +575,7 @@
     <string name="home_app_info_uninstall_title">إلغاء تثبيت هذا التطبيق؟</string>
     <string name="home_app_info_uninstall_removes_data">سيتم إزالة التطبيق وبياناته من هذا الجهاز</string>
     <string name="batch_uninstall_confirm_body">سيتم حذف التطبيقات المحددة نهائيًا من جهازك</string>
-    <string name="batch_delete_confirm_body">سيتم إلغاء تثبيت التطبيقات الموجودة على هذا الجهاز مع بياناتها. كما سيتم حذف ملفات APK الأصلية والمعدلة المحفوظة أيضاً</string>
+    <string name="batch_delete_confirm_body">سيتم إلغاء تثبيت التطبيقات الموجودة على هذا الجهاز مع بياناتها. كما سيتم حذف ملفات APK الأصلية والمعدلة المحفوظة أيضًا</string>
     <string name="home_app_info_remove_app_warning">هذا سيحذف بشكل دائم:</string>
     <string name="home_app_info_delete_item_database">إدخال قاعدة البيانات</string>
     <string name="home_app_info_delete_item_patched_apk">ملف APK معدّل</string>

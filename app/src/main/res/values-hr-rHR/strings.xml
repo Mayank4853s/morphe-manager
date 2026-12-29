@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Nije bilo moguće provjeriti najnovije izdanje. Krpanje s instaliranim paketom i dalje radi, a sljedeća provjera ažuriranja će pokušati ponovno</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Paket patcheva nije moguće preuzeti. Izvorna poveznica možda nije ispravna ili datoteka ne postoji.</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Paket patcheva nije bilo moguće preuzeti. Izvorna poveznica je možda netočna ili datoteka ne postoji. Dodirnite za promjenu.</string>
+    <string name="sources_management_awaits_download_hint">Skup zakrpa još nije preuzet. Dodirnite za preuzimanje</string>
     <string name="sources_management_outdated_manager_badge">Ažururajte Morphe</string>
     <string name="sources_management_outdated_manager_hint">Ovaj izvorni kod je napravljen za patcher %1$s, ali Morphe %2$s uključuje patcher %3$s. Ažurirajte Morphe da biste ga koristili.</string>
     <string name="sources_management_held_back_badge">Srušeno</string>
@@ -395,6 +396,7 @@ Odaberite odakle ćete preuzeti APK datoteku"</string>
     <string name="expert_mode_options_customized">Prilagođeno</string>
     <string name="expert_mode_patch_required_by_installer">Obavezno za odabrani cilj instalacije</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Primijenjeno ipak, zahtijeva %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Nije dostupno za odabranu ciljnu instalaciju</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Potreban je APK izgrađen za %s</string>
     <string name="expert_mode_multiple_sources_warning_title">Odabrano više izvora patcheva</string>

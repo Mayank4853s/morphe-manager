@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Najnovije izdanje nije mogla biti provjerena. Patchovanje sa instaliranim paketom i dalje radi, a sljedeća provjera ažuriranja će pokušati ponovo</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Paket zakrpa nije mogao biti preuzet. URL izvora je možda neispravan ili fajl ne postoji</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Paket zakrpa nije mogao biti preuzet. Izvorni URL je možda neispravan ili datoteka ne postoji. Dodirnite da ga promijenite</string>
+    <string name="sources_management_awaits_download_hint">Paket zakrpa još nije preuzet. Dodirnite da ga preuzmete</string>
     <string name="sources_management_outdated_manager_badge">Ažuriraj Morphe</string>
     <string name="sources_management_outdated_manager_hint">Ovaj izvor je napravljen za zakrpljivač %1$s, ali Morphe %2$s uključuje zakrpljivač %3$s. Ažurirajte Morphe da biste ga koristili</string>
     <string name="sources_management_held_back_badge">Srušeno</string>
@@ -393,6 +394,7 @@ Izaberite odakle preuzeti njen APK"</string>
     <string name="expert_mode_options_customized">Prilagođeno</string>
     <string name="expert_mode_patch_required_by_installer">Obavezno za odabrani cilj instalacije</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Ipak primijenjeno, zahtijeva %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Nije dostupno za odabrani cilj instalacije</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Potreban je APK izgrađen za %s</string>
     <string name="expert_mode_multiple_sources_warning_title">Odabrano više izvora zakrpa</string>
@@ -807,6 +809,7 @@ Deinstalacija će trajno izbrisati sve podatke aplikacije"</string>
     <string name="patcher_out_of_memory_message">Patcheru je ponestalo memorije sa heap-om od %1$s MB. Ova aplikacija je prevelika za odabrane patch-ove. Pokušajte patch-ovati sa manje izvora patch-ova ili odaberite manje patch-ova</string>
     <string name="install_app_success">Uspješno instalirano</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Aplikacija je instalirana, ali Morphe nije mogao dodati u vaše zakrpljene aplikacije</string>
     <string name="install_app_fail">Neuspješna instalacija aplikacije: %s</string>
     <string name="install_ignore_signature">Instaliraj ipak</string>
     <string name="install_ignore_signature_description">Zadržava podatke aplikacije, ali radi samo ako root modul onemogući provjeru potpisa Androida</string>

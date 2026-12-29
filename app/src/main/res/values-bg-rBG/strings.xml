@@ -221,6 +221,7 @@
     <string name="sources_management_metadata_unavailable_hint">Последната версия не можа да бъде проверена. Пачването с инсталирания пакет все още работи, а следващата проверка за актуализации ще опита отново</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Пакетът с пачове не може да бъде изтеглен. URL адресът на източника може да е неверен или файлът не съществува</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Пакетът с пачове не можа да бъде изтеглен. URL адресът на източника може да е неправилен или файлът не съществува. Докоснете, за да го промените</string>
+    <string name="sources_management_awaits_download_hint">Пакетът с пачове още не е изтеглен. Докоснете, за да го изтеглите</string>
     <string name="sources_management_outdated_manager_badge">Актуализиране на Morphe</string>
     <string name="sources_management_outdated_manager_hint">Този източник е създаден за пачер %1$s, но Morphe %2$s включва пачер %3$s. Актуализирайте Morphe, за да го използвате.</string>
     <string name="sources_management_held_back_badge">Срив</string>
@@ -396,6 +397,7 @@
     <string name="expert_mode_options_customized">Персонализиран</string>
     <string name="expert_mode_patch_required_by_installer">Изисква се за избраната инсталационна цел</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Приложено въпреки това, изисква се от %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Не е налично за избраната инсталационна цел</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Изисква APK, създаден за %s</string>
     <string name="expert_mode_multiple_sources_warning_title">Избрани са пачове от различни източници</string>
@@ -810,6 +812,7 @@
     <string name="patcher_out_of_memory_message">Патчерът остана без памет при heap от %1$s МБ. Това приложение е твърде голямо за избраните пачове. Опитайте да пачнете с по-малко източници на пачове или изберете по-малко пачове</string>
     <string name="install_app_success">Инсталирано успешно</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Приложението е инсталирано, но Morphe не можа да го добави към вашите пачнати приложения</string>
     <string name="install_app_fail">Неуспешно инсталиране на приложението: %s</string>
     <string name="install_ignore_signature">Инсталирай все пак</string>
     <string name="install_ignore_signature_description">Запазва данните на приложението, но работи само ако root модул деактивира проверката на подпис в Android</string>

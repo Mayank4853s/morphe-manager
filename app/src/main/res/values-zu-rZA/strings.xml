@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Kukwazile ukuhlolwa kokukhipha kwakugcina. Ukulungisa ngebhande elifakile kusasebenza, kanti ukuhlolwa okulandelayo kokuvuselelwa kuzozama futhi</string>
     <string name="sources_management_metadata_unavailable_hint_missing">I-patch bundle ayikwazanga ukulandwa. I-URL komthombo kungenzeka ayilungile noma ifayela alikho</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">I-patch bundle ayikwazanga ukulandwa. I-URL yomthombo kungenzeka ukuthi ayilungile noma ifayela alikho. Thinta ukuze uyishintshe</string>
+    <string name="sources_management_awaits_download_hint">Iphakheji yokulungisa ayikalandwa okwamanje. Thepha ukuze uyilande</string>
     <string name="sources_management_outdated_manager_badge">Update iMorphe</string>
     <string name="sources_management_outdated_manager_hint">Lolu thambo lwakhelwe i-patcher %1$s, kodwa iMorphe %2$s ihlanganise i-patcher %3$s. Update iMorphe ukuze ukusebenzise</string>
     <string name="sources_management_held_back_badge">I-crashed</string>
@@ -393,6 +394,7 @@ Khetha ukuthi uthathe i-APK yayo kuphi"</string>
     <string name="expert_mode_options_customized">Okuhlelwe ngokukhethekile</string>
     <string name="expert_mode_patch_required_by_installer">Kudingeka ekuhlanganiseni okukhethiwe</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Kusetshenzisiwe noma kunjalo, kudingwa yi-%s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Alitholakali ekuhlanganiseni okukhethiwe</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Kudingeka kube ne-APK eyakhelwe u-%s</string>
     <string name="expert_mode_multiple_sources_warning_title">Kukhethwe izimithombo yezipathi eziningi</string>
@@ -807,6 +809,7 @@ Ukususa kuzosula uphakade yonke idatha yohlelo"</string>
     <string name="patcher_out_of_memory_message">I-patcher ipheliselwe inkumbulo nge-heap engu-%1$s MB. Le app inkulu kakhulu kuma-patches akhethiwe. Zama uku-patch usebenzisa imithombo embalwa yama-patch, noma ukhethe ama-patches ambalwa</string>
     <string name="install_app_success">Kufakwe ngempumelelo</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Uhlelo lufakiwe, kodwa uMorphe akakwazanga ukulengeza kuzinhlelo zakho ezilungisiwe</string>
     <string name="install_app_fail">Kuhleleke ukufaka i-app: %s</string>
     <string name="install_ignore_signature">Faka noma kunjani</string>
     <string name="install_ignore_signature_description">Yigcina idatha ye-app, kodwa isebenza kuphelaUma i-root module ikhwelisa ukuqinisekisa isigingisigi se-Android</string>

@@ -15,7 +15,7 @@
     <plurals name="patch_count">
         <item quantity="one">%s patch</item>
         <item quantity="few">%s patcheva </item>
-        <item quantity="other">%s patcheva </item>
+        <item quantity="other">%s patcheva</item>
     </plurals>
     <plurals name="universal_patch_count">
         <item quantity="one">%s univerzalni patch</item>

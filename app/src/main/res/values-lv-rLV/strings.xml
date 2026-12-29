@@ -220,6 +220,7 @@
     <string name="sources_management_metadata_unavailable_hint">Neizdevās pārbaudīt jaunāko izlaidi. Patching ar instalēto pakaupi joprojām darbojas, un nākamā atjauninājumu pārbaude mēģinās vēlreiz</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Labojumu pakotni neizdevās lejupielādēt. Avota URL var būt nepareizs vai fails neeksistē</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Patchu pakotni neizdevās lejupielādēt. Avota URL adrese var būt nepareiza vai fails neeksistē. Pieskarieties, lai to mainītu</string>
+    <string name="sources_management_awaits_download_hint">Ielāpu kopa vēl nav lejupielādēta. Pieskarieties, lai to lejupielādētu</string>
     <string name="sources_management_outdated_manager_badge">Atjaunināt Morphe</string>
     <string name="sources_management_outdated_manager_hint">Šis avots ir izveidots labotājam %1$s, taču Morphe %2$s ietver labotāju %3$s. Lai to izmantotu, atjauniniet Morphe</string>
     <string name="sources_management_held_back_badge">Avārija</string>
@@ -393,6 +394,7 @@ Izvēlieties, no kurienes ņemt tās APK"</string>
     <string name="expert_mode_options_customized">Pielāgots</string>
     <string name="expert_mode_patch_required_by_installer">Nepieciešams izvēlētajam instalācijas mērķim</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">Tomēr pielietots, nepieciešams %s</string>
     <string name="expert_mode_patch_unavailable_for_installer">Nav pieejams izvēlētajam instalācijas mērķim</string>
     <string name="expert_mode_patch_unavailable_for_architecture">Nepieciešams izveidot APK failu %s</string>
     <string name="expert_mode_multiple_sources_warning_title">Atlasīti vairāki labojumu avoti</string>
@@ -807,6 +809,7 @@ Atinstalējot tiks neatgriezeniski dzēsti visi lietotnes dati"</string>
     <string name="patcher_out_of_memory_message">Patcheram izbeidzās atmiņa ar %1$s MB kaudzi. Šī lietotne ir pārāk liela izvēlētajiem patchiem. Mēģiniet veikt patchēšanu ar mazāku patchu avotu skaitu vai izvēlieties mazāk patchu</string>
     <string name="install_app_success">Veiksmīgi instalēts</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">Lietotne ir instalēta, taču Morphe nevarēja pievienot to jūsu ielāpotajām lietotnēm</string>
     <string name="install_app_fail">Lietotnes instalēšana neizdevās: %s</string>
     <string name="install_ignore_signature">Installēt jebkurā gadījumā</string>
     <string name="install_ignore_signature_description">Saglabā lietotnes datus, taču tas darbojas tikai tad, ja root modulis deaktivē Android paraksta pārbaudi</string>
