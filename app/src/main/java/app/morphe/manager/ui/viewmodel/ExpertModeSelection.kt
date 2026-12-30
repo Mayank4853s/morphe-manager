@@ -17,6 +17,7 @@ import app.morphe.manager.domain.selection.PatchSelectionUtils.listedWith
 import app.morphe.manager.domain.selection.PatchSelectionUtils.mergeBundleOptions
 import app.morphe.manager.domain.selection.PatchSelectionUtils.spansMultipleBundles
 import app.morphe.manager.domain.selection.PatchTarget
+import app.morphe.manager.domain.selection.withDefaultOriginalPackage
 import app.morphe.manager.patcher.patch.*
 import app.morphe.manager.util.*
 import kotlinx.coroutines.CoroutineScope
@@ -106,7 +107,7 @@ class ExpertModeSelection(
         applyMutes()
         start(patches, options)
         savedPatches = patches
-        savedOptions = options
+        savedOptions = this.options
         this.changes = changes
         this.allowIncompatible = allowIncompatible
         this.target = target
@@ -162,23 +163,30 @@ class ExpertModeSelection(
     override fun lockState(patch: PatchInfo) = target.lockState(patch, singleBundle = !hasMultipleBundles)
 
     // The install target's rules have the last say on every edit, scoped to the sources shown
-    override fun settle(selection: PatchSelection) = target.applyTo(selection, bundles)
+    override fun settle(selection: PatchSelection) = target.applyTo(
+        selection.withDefaultOriginalPackage(app?.packageName.orEmpty(), bundles, allowIncompatible),
+        bundles
+    )
 
     override fun patchOf(bundleUid: Int, patchName: String) = bundlePatches(bundleUid)[patchName]
 
     /** The patches the run would have started with, the bundle's defaults for the install target. */
-    override fun defaultsOf(bundleUid: Int) = bundles.firstOrNull { it.uid == bundleUid }
-        ?.patchSequence(allowIncompatible)
-        ?.filter(target::defaultSelected)
-        ?.mapTo(mutableSetOf()) { it.name }
+    override fun defaultsOf(bundleUid: Int): Set<String>? {
+        val bundle = bundles.firstOrNull { it.uid == bundleUid } ?: return null
+        val defaults = bundle.patchSequence(allowIncompatible)
+            .filter(target::defaultSelected)
+            .mapTo(mutableSetOf()) { it.name }
+        return mapOf(bundleUid to defaults)
+            .withDefaultOriginalPackage(app?.packageName.orEmpty(), listOf(bundle), allowIncompatible)[bundleUid]
+    }
 
     override val setsPackageName get() = app?.packageName.orEmpty()
 
     override val hasSavedSelection get() = savedPatches.values.any { it.isNotEmpty() }
 
     override fun restoreSaved() {
-        update(savedPatches)
         options = savedOptions
+        update(savedPatches)
         panel.restored()
     }
 
@@ -195,6 +203,7 @@ class ExpertModeSelection(
 
         mutedSources = emptySet()
         applyMutes()
+        update(selection)
     }
 
     private fun applyMutes() {
@@ -226,7 +235,9 @@ class ExpertModeSelection(
 
             // The copy comes from a run that may have targeted another installer
             replaceBundle(targetBundleUid, copied.patches)
-            options = options.mergeBundleOptions(targetBundleUid, copied.options)
+            options = optionsWithOriginalPackageDefaults(
+                options.mergeBundleOptions(targetBundleUid, copied.options)
+            )
 
             panel.copied(copied.patches.size)
         }
@@ -240,8 +251,8 @@ class ExpertModeSelection(
             val snapshot = panel.resolveSet(set, allBundles)
             if (app !== forApp) return@launch
 
-            update(snapshot.patches)
             options = snapshot.options
+            update(snapshot.patches)
             panel.applied(set)
         }
     }

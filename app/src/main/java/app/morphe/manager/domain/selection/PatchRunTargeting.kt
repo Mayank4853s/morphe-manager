@@ -7,6 +7,8 @@ package app.morphe.manager.domain.selection
 
 import app.morphe.manager.patcher.patch.PatchBundleInfo
 import app.morphe.manager.patcher.patch.PatchInfo
+import app.morphe.manager.util.KnownApps
+import app.morphe.manager.util.Options
 import app.morphe.manager.util.PatchSelection
 
 /**
@@ -51,6 +53,25 @@ internal fun producesClone(
  */
 internal fun PatchSelection.selectsRename(declaresPackageName: (bundleUid: Int, patchName: String) -> Boolean) =
     any { [bundleUid, patchNames] -> patchNames.any { declaresPackageName(bundleUid, it) } }
+
+/**
+ * Whether this selection builds under a package name other than the app's own, reading the
+ * package-name option where the user set one. Other apps keep [selectsRename]'s metadata-only rule.
+ */
+internal fun PatchSelection.selectsRename(
+    originalPackageName: String,
+    options: Options,
+    declaresPackageName: (bundleUid: Int, patchName: String) -> Boolean
+): Boolean {
+    if (originalPackageName != KnownApps.YOUTUBE_MUSIC) return selectsRename(declaresPackageName)
+
+    return any { [bundleUid, patchNames] ->
+        patchNames.any { patchName ->
+            declaresPackageName(bundleUid, patchName) &&
+                options[bundleUid]?.get(patchName)?.get(PACKAGE_NAME_OPTION_KEY) != originalPackageName
+        }
+    }
+}
 
 /** Whether the patch [patchName] of source [bundleUid] is one of [PatchInfo.declaresPackageName]. */
 internal fun Iterable<PatchBundleInfo.Scoped>.patchDeclaresPackageName(bundleUid: Int, patchName: String) =

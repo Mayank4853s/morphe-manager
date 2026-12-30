@@ -46,6 +46,7 @@ import app.morphe.manager.domain.selection.PatchSelectionUtils.listedWith
 import app.morphe.manager.domain.selection.PatchSelectionUtils.mergeBundleOptions
 import app.morphe.manager.domain.selection.PatchSelectionUtils.spansMultipleBundles
 import app.morphe.manager.domain.selection.SavedPatchConfiguration
+import app.morphe.manager.domain.selection.withDefaultOriginalPackage
 import app.morphe.manager.notification.UpdateNotificationDelivery
 import app.morphe.manager.notification.UserMessages
 import app.morphe.manager.patcher.patch.*
@@ -96,6 +97,8 @@ class BatchPatchEdit(
     // the same set the plan was resolved from
     private val allowIncompatible: Boolean
 ) : PatchSelectionEditor(scope) {
+    private val patchesByName = bundles.patchesByName()
+
     init {
         start(savedSelection, initialOptions)
     }
@@ -107,30 +110,33 @@ class BatchPatchEdit(
 
     val hasMultipleBundles get() = selection.spansMultipleBundles()
 
-    private val patchesByName = bundles.patchesByName()
-
     override fun lockState(patch: PatchInfo) =
         patch.lockState(installerType, apkArchitecture, !hasMultipleBundles)
 
     /** Availability rules of the install target, so an edit lands on the plan already settled. */
     override fun settle(selection: PatchSelection) =
-        selection.applyAvailability(installerType, apkArchitecture, patchesByName)
+        selection.withDefaultOriginalPackage(packageName, bundles, allowIncompatible)
+            .applyAvailability(installerType, apkArchitecture, patchesByName)
 
     override fun patchOf(bundleUid: Int, patchName: String) = patchesOf(bundleUid)[patchName]
 
     /** What the plan would have resolved on its own. */
-    override fun defaultsOf(bundleUid: Int) = bundles.firstOrNull { it.uid == bundleUid }
-        ?.patchSequence(allowIncompatible)
-        ?.filter { it.defaultSelected(installerType, apkArchitecture) }
-        ?.mapTo(mutableSetOf()) { it.name }
+    override fun defaultsOf(bundleUid: Int): Set<String>? {
+        val bundle = bundles.firstOrNull { it.uid == bundleUid } ?: return null
+        val defaults = bundle.patchSequence(allowIncompatible)
+            .filter { it.defaultSelected(installerType, apkArchitecture) }
+            .mapTo(mutableSetOf()) { it.name }
+        return mapOf(bundleUid to defaults)
+            .withDefaultOriginalPackage(packageName, listOf(bundle), allowIncompatible)[bundleUid]
+    }
 
     override val setsPackageName get() = packageName
 
     override val hasSavedSelection get() = savedSelection.values.any { it.isNotEmpty() }
 
     override fun restoreSaved() {
-        update(savedSelection)
         options = initialOptions
+        update(savedSelection)
         panel.restored()
     }
 
@@ -161,7 +167,9 @@ class BatchPatchEdit(
             ) ?: return@launch
 
             replaceBundle(targetBundleUid, copied.patches)
-            options = options.mergeBundleOptions(targetBundleUid, copied.options)
+            options = optionsWithOriginalPackageDefaults(
+                options.mergeBundleOptions(targetBundleUid, copied.options)
+            )
             panel.copied(copied.patches.size)
         }
     }
@@ -169,8 +177,8 @@ class BatchPatchEdit(
     override fun applySet(set: SelectionSetSummary) {
         scope.launch {
             val snapshot = panel.resolveSet(set, bundles)
-            update(snapshot.patches)
             options = snapshot.options
+            update(snapshot.patches)
             panel.applied(set)
         }
     }

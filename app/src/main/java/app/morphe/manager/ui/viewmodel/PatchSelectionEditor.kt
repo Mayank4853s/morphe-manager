@@ -16,6 +16,8 @@ import app.morphe.manager.domain.selection.PatchSelectionUtils.resetOptionsForPa
 import app.morphe.manager.domain.selection.PatchSelectionUtils.togglePatch
 import app.morphe.manager.domain.selection.PatchSelectionUtils.updateOption
 import app.morphe.manager.domain.selection.PatchSelectionUtils.withBundle
+import app.morphe.manager.domain.selection.declaresPackageName
+import app.morphe.manager.domain.selection.withDefaultOriginalPackageOption
 import app.morphe.manager.patcher.patch.PatchInfo
 import app.morphe.manager.patcher.patch.PatchLockState
 import app.morphe.manager.patcher.patch.blocksToggle
@@ -68,14 +70,30 @@ abstract class PatchSelectionEditor(protected val scope: CoroutineScope) : Selec
     /** Starts editing [selection] and [options] as they are, the way the dialog opens on them. */
     protected fun start(selection: PatchSelection, options: Options) {
         this.selection = selection
-        this.options = options
+        this.options = optionsWithOriginalPackageDefaults(options, selection)
         universalArmedFor = null
     }
 
     /** Takes [selection] as edited, settled by the install target's rules. */
     protected fun update(selection: PatchSelection) {
         this.selection = settle(selection)
+        this.options = optionsWithOriginalPackageDefaults(options, this.selection)
     }
+
+    /**
+     * Fills in the default package option of apps that keep their original package unless the
+     * user overrides it, preserving any value already present, including an explicit clear.
+     */
+    protected fun optionsWithOriginalPackageDefaults(
+        source: Options,
+        targetSelection: PatchSelection = selection
+    ): Options = source.withDefaultOriginalPackageOption(
+        originalPackageName = setsPackageName,
+        selection = targetSelection,
+        declaresPackageName = { bundleUid, patchName ->
+            patchOf(bundleUid, patchName)?.declaresPackageName == true
+        }
+    )
 
     /** Replaces what [bundleUid] has selected with [patches]. */
     protected fun replaceBundle(bundleUid: Int, patches: Set<String>) {
@@ -136,7 +154,7 @@ abstract class PatchSelectionEditor(protected val scope: CoroutineScope) : Selec
     }
 
     fun resetOptions(bundleUid: Int, patchName: String) {
-        options = options.resetOptionsForPatch(bundleUid, patchName)
+        options = optionsWithOriginalPackageDefaults(options.resetOptionsForPatch(bundleUid, patchName))
     }
 
     override fun deleteSet(set: SelectionSetSummary) {

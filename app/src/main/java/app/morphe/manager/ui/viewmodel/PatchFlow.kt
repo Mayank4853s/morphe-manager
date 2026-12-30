@@ -1120,7 +1120,11 @@ class PatchFlow(
         if (isExpertMode()) pendingConfigurationKey(
             originalPackageName = selectedApp.packageName,
             repatchedPackageName = session?.repatchPackageName,
-            selectsRename = finalPatches.selectsRename(bundles::patchDeclaresPackageName)
+            selectsRename = finalPatches.selectsRename(
+                originalPackageName = selectedApp.packageName,
+                options = finalOptions,
+                declaresPackageName = bundles::patchDeclaresPackageName
+            )
         )?.let { configurationKey ->
             savedConfiguration.save(
                 configurationKey = configurationKey,

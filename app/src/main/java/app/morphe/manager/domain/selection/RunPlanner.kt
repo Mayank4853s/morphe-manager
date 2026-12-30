@@ -209,19 +209,33 @@ class RunPlanner(
             patches: PatchSelection,
             options: Options,
             changes: PatchChanges = PatchChanges()
-        ) = RunPlan.Expert(
-            allBundles = availableBundles,
-            mutedSources = heldBackSources,
-            // The dialog opens on the source answering for the APK, or on the first one
-            // contributing when the others were left out
-            leadingBundleUid = bundleUid ?: contributingBundles
-                .takeIf { it.size < allBundles.size }
-                ?.firstOrNull()?.uid,
-            patches = target.applyTo(patches, allBundles),
-            options = options,
-            changes = changes,
-            target = target
-        )
+        ): RunPlan.Expert {
+            val selectedPatches = target.applyTo(
+                patches.withDefaultOriginalPackage(app.packageName, allBundles, request.allowIncompatible),
+                allBundles
+            )
+            val selectedOptions = options.withDefaultOriginalPackageOption(
+                originalPackageName = app.packageName,
+                selection = selectedPatches,
+                declaresPackageName = { bundleUid, patchName ->
+                    allBundles.patchDeclaresPackageName(bundleUid, patchName)
+                }
+            )
+
+            return RunPlan.Expert(
+                allBundles = availableBundles,
+                mutedSources = heldBackSources,
+                // The dialog opens on the source answering for the APK, or on the first one
+                // contributing when the others were left out
+                leadingBundleUid = bundleUid ?: contributingBundles
+                    .takeIf { it.size < allBundles.size }
+                    ?.firstOrNull()?.uid,
+                patches = selectedPatches,
+                options = selectedOptions,
+                changes = changes,
+                target = target
+            )
+        }
 
         val picked = request.picked
         if (expertMode || picked != null) {
@@ -267,12 +281,27 @@ class RunPlanner(
 
             // Patches simple mode picked go with the options it keeps per app, while a selection
             // made by hand carries its own
-            is SimpleChoice.Patches -> RunPlan.Start(
-                patches = target.applyTo(choice.patches, allBundles),
-                options = withContext(Dispatchers.IO) { patchOptionsPrefs.exportPatchOptions(app.packageName) },
-                allowIncompatible = choice.allowIncompatible,
-                scope = allBundles.mapTo(mutableSetOf()) { it.uid }
-            )
+            is SimpleChoice.Patches -> {
+                val selectedPatches = target.applyTo(
+                    choice.patches.withDefaultOriginalPackage(app.packageName, allBundles, choice.allowIncompatible),
+                    allBundles
+                )
+                val options = withContext(Dispatchers.IO) { patchOptionsPrefs.exportPatchOptions(app.packageName) }
+                    .withDefaultOriginalPackageOption(
+                        originalPackageName = app.packageName,
+                        selection = selectedPatches,
+                        declaresPackageName = { bundleUid, patchName ->
+                            allBundles.patchDeclaresPackageName(bundleUid, patchName)
+                        }
+                    )
+
+                RunPlan.Start(
+                    patches = selectedPatches,
+                    options = options,
+                    allowIncompatible = choice.allowIncompatible,
+                    scope = allBundles.mapTo(mutableSetOf()) { it.uid }
+                )
+            }
         }
     }
 }

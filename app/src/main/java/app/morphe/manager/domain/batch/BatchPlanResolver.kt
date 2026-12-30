@@ -35,6 +35,9 @@ import app.morphe.manager.domain.repository.PatchSelectionRepository
 import app.morphe.manager.domain.selection.PatchSelectionUtils.applyAvailability
 import app.morphe.manager.domain.selection.SavedPatchConfiguration
 import app.morphe.manager.domain.selection.declaresPackageName
+import app.morphe.manager.domain.selection.patchDeclaresPackageName
+import app.morphe.manager.domain.selection.withDefaultOriginalPackage
+import app.morphe.manager.domain.selection.withDefaultOriginalPackageOption
 import app.morphe.manager.patcher.patch.PatchBundleInfo
 import app.morphe.manager.patcher.patch.PatchBundleInfo.Extensions.contributingAt
 import app.morphe.manager.patcher.patch.PatchBundleInfo.Extensions.patchesByName
@@ -381,6 +384,7 @@ class BatchPlanResolver(
 
         val selection = resolveSelection(
             configurationKey = configurationKey,
+            packageName = packageName,
             bundles = contributing,
             allowIncompatible = allowIncompatible,
             useMount = useMount,
@@ -389,7 +393,13 @@ class BatchPlanResolver(
 
         if (selection.patches.values.sumOf { it.size } == 0) return blocked(contributing, nothingSelected = true)
 
-        val savedOptions = resolveOptions(target, configurationKey, contributing, selection.selectedByHand)
+        val savedOptions = resolveOptions(
+            target = target,
+            configurationKey = configurationKey,
+            bundles = contributing,
+            selectedByHand = selection.selectedByHand,
+            selection = selection.patches
+        )
 
         // A queue must not stop to ask about one app, so a path that leads nowhere is dropped
         // here and reported on the preflight screen instead of failing inside the patcher
@@ -456,6 +466,7 @@ class BatchPlanResolver(
      */
     private suspend fun resolveSelection(
         configurationKey: String,
+        packageName: String,
         bundles: List<PatchBundleInfo.Scoped>,
         allowIncompatible: Boolean,
         useMount: Boolean,
@@ -468,6 +479,7 @@ class BatchPlanResolver(
                 patch.defaultSelected(installerType, apkArchitecture)
             }
             .filterValues { it.isNotEmpty() }
+            .withDefaultOriginalPackage(packageName, bundles, allowIncompatible)
             .applyAvailability(installerType, apkArchitecture, patchesByName)
 
         if (!prefs.useExpertMode.get()) return ResolvedSelection(defaults, selectedByHand = false)
@@ -476,10 +488,10 @@ class BatchPlanResolver(
         // the expert dialog applies when it merges new patches in
         val saved = savedConfiguration.selection(configurationKey, bundles, installerType, apkArchitecture)
         if (saved != null && saved.patches.isNotEmpty()) {
-            return ResolvedSelection(
-                saved.patches.applyAvailability(installerType, apkArchitecture, patchesByName),
-                selectedByHand = true
-            )
+            val selected = saved.patches
+                .withDefaultOriginalPackage(packageName, bundles, allowIncompatible)
+                .applyAvailability(installerType, apkArchitecture, patchesByName)
+            return ResolvedSelection(selected, selectedByHand = true)
         }
 
         return ResolvedSelection(defaults, selectedByHand = true)
@@ -496,14 +508,21 @@ class BatchPlanResolver(
         target: BatchTarget,
         configurationKey: String,
         bundles: List<PatchBundleInfo.Scoped>,
-        selectedByHand: Boolean
+        selectedByHand: Boolean,
+        selection: PatchSelection
     ): Options {
-        if (!selectedByHand) {
-            return runCatching { patchOptionsPrefs.exportPatchOptions(target.packageName) }
+        val options = if (!selectedByHand) {
+            runCatching { patchOptionsPrefs.exportPatchOptions(target.packageName) }
                 .getOrDefault(emptyMap())
+        } else {
+            savedConfiguration.options(configurationKey, bundles)
         }
 
-        return savedConfiguration.options(configurationKey, bundles)
+        return options.withDefaultOriginalPackageOption(
+            originalPackageName = target.packageName,
+            selection = selection,
+            declaresPackageName = bundles::patchDeclaresPackageName
+        )
     }
 
     /**
